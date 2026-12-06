@@ -13,13 +13,12 @@
 
 | 採用向けに確認したいこと | ページ |
 | --- | --- |
-| 共有フォルダを開けない利用者に、何を聞き、どう案内するか | [受付から業務再開までの模擬チケット](https://github.com/ns7jp/ns7jp/blob/main/docs/helpdesk-intake.md) |
-| Windowsの検証環境で本人が何を確かめたか | [AIの案内による部署別の共有アクセス試験](https://github.com/ns7jp/server/blob/main/docs/evidence/2026-11-10-kvm-ad-client-access-gpo.md) |
-| サイトが開けないとき、何を確かめるか | [Codexによるネットワークの測定と利用者への連絡例](learning-docs/network-triage-lab.md) |
-| 何を作り、どこまで取り組んだか | [制作概要](https://ns7jp.github.io/project-brief.html) |
-| 実際の結果・失敗・未確認範囲 | [動作確認の記録](https://ns7jp.github.io/evidence-demo.html) |
-| 経歴・資格・応募情報 | [履歴書](https://ns7jp.github.io/resume.html)・[自己紹介](https://ns7jp.github.io/me.html) |
-| 作業時の確認・相談・報告 | [仕事の進め方](https://ns7jp.github.io/work-readiness.html) |
+| 共有フォルダ・アクセス権・社内サイトの一次対応（サイト内で完結） | [ヘルプデスク一次対応の事例](https://ns7jp.github.io/helpdesk.html) |
+| ブラウザで試せる受付・返信文・引き継ぎ票の作成デモ | [一次対応・引き継ぎ票ジェネレーター](https://ns7jp.github.io/helpdesk-tool.html) |
+| 経歴・資格・希望条件（A4印刷対応） | [1ページ履歴書](https://ns7jp.github.io/resume.html)・[自己紹介](https://ns7jp.github.io/me.html) |
+| 作業時の確認・相談・報告の進め方 | [仕事の進め方](https://ns7jp.github.io/work-readiness.html) |
+| 技術ごとの確認範囲・運用・開発への学習例 | [スキル](https://ns7jp.github.io/skills.html)・[作品一覧](https://ns7jp.github.io/works.html) |
+| Linuxサーバー構築・監視・復旧の記録 | [制作概要](https://ns7jp.github.io/project-brief.html)・[動作確認の記録](https://ns7jp.github.io/evidence-demo.html) |
 
 ## 学習用のページ
 
@@ -29,7 +28,7 @@
 
 ## 開発体制について
 
-文書・コード・テストの作成と操作の案内に、Claude Code / Codexを利用しています。個人学習の記録であり、本人操作・AI実行・CIの結果を分けて示しています。AIなしでの独力再現・説明は未確認です。[支援範囲の詳細](https://github.com/ns7jp/ns7jp/blob/main/docs/resume.md#4-b-ポートフォリオにおける-ai-支援の範囲)
+文書・コード・テストの作成と操作案内に Claude Code / Codex を利用しています。社内研修での実機確認、AI案内を受けた個人VM操作、CI実行の結果を区別して示しています。[支援範囲の詳細](https://github.com/ns7jp/ns7jp/blob/main/docs/resume.md#4-b-ポートフォリオにおける-ai-支援の範囲) ／ [AIなし自力再現の練習シート](learning-docs/solo-practice-guide.md)
 
 ## ローカルで確認する方法
 

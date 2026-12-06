@@ -69,6 +69,7 @@
     <!-- このサイト独自のスタイルシート。色・レイアウト・アニメーションを定義。 -->
     <link rel="stylesheet" href="css/style.css?v=20261113-1">
     <link rel="stylesheet" href="css/work-readiness.css?v=20260826-1">
+    <link rel="stylesheet" href="css/helpdesk.css?v=20261206-1">
     <!-- アイコンフォントFont Awesome（CDN経由）。<i class="fa-..."></i>でアイコンを表示できる。 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -118,16 +119,6 @@
     <!-- ===== スクリーンリーダー / キーボード操作向け：メインへスキップ ===== -->
     <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
 
-    <!-- ===== ローダー（ページ読み込み中に表示するアニメーション） ===== -->
-    <!-- ページが完全に読み込まれるまで一時的に表示される画面。読み込み完了後、JSでフェードアウトする。 -->
-    <div class="loader">
-        <div class="loader-content">
-            <!-- くるくる回るアニメーション本体（CSSで動きを付けている） -->
-            <div class="loader-spinner"></div>
-            <span>Welcome</span>
-        </div>
-    </div>
-
     <!-- ===== モバイル用メニュー切替ボタン（ハンバーガーメニュー） ===== -->
     <!-- スマホ画面のときだけ表示される。タップするとナビゲーションが開閉する。
          button要素 + aria-expanded/aria-controls でキーボード・スクリーンリーダーからも操作できる。 -->
@@ -146,7 +137,7 @@
         <nav id="site-nav">
             <ul>
                 <!-- li要素1つ＝メニュー項目1つ。aタグでリンク、iタグでアイコンを表示。 -->
-                <li><a href="infra-lab.html"><i class="fa-solid fa-server" aria-hidden="true"></i><span>サーバー構築</span></a></li>
+                <li><a href="helpdesk.html"><i class="fa-solid fa-headset" aria-hidden="true"></i><span>ヘルプデスク</span></a></li>
                 <li><a href="works.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>作品</span></a></li>
                 <li><a href="skills.html"><i class="fa-solid fa-desktop" aria-hidden="true"></i><span>スキル</span></a></li>
                 <li><a href="resume.html"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><span>履歴書</span></a></li>
@@ -164,9 +155,9 @@
             <h1 class="hero-title animate-slide-up"><span class="line1">島田 則幸</span><span class="line2">ヘルプデスクから<wbr>運用・開発へ</span></h1>
             <p class="hero-description animate-fade-in-delay">物流の現場で、新人が商品を探せるよう、倉庫の地図とチェックリストを作りました。<br>まずは社内ヘルプデスクで利用者の仕事を支え、将来は障害の原因を調べたり、手作業を減らすツールを作ったりできるエンジニアを目指しています。</p>
             <div class="hero-buttons animate-fade-in-delay2">
-                <a href="https://github.com/ns7jp/ns7jp/blob/main/docs/helpdesk-intake.md" class="btn btn-primary">ヘルプデスクの模擬チケット</a>
-                <a href="skills.html#engineering-paths" class="btn btn-outline">次に挑戦したい仕事と学習例</a>
-                <a href="#one-minute-summary" class="btn btn-outline">経歴・現在の状況</a>
+                <a href="helpdesk.html" class="btn btn-primary">一次対応の事例を見る</a>
+                <a href="helpdesk-tool.html" class="btn btn-outline">受付・引き継ぎツール（動作デモ）</a>
+                <a href="resume.html" class="btn btn-outline">1ページ履歴書</a>
             </div>
         </div>
         <div class="scroll-indicator"><span>Scroll</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></div>
@@ -178,20 +169,21 @@
             <div class="value-grid">
                 <article class="value-card">
                     <i class="fa-solid fa-headset" aria-hidden="true"></i><h3>「異動先の共有フォルダが開けません」</h3>
-                    <p>会議までに必要な資料を聞き取り、権限担当に引き継ぐ模擬チケットです。利用者への途中連絡と、資料を開けたか確かめるまでの会話を掲載しています。</p>
-                    <a href="https://github.com/ns7jp/ns7jp/blob/main/docs/helpdesk-intake.md">受付から完了までのやり取り</a>
+                    <p>会議までに必要な資料と影響範囲を聞き取り、権限担当へ引き継ぐ模擬対応です。利用者への途中連絡から業務再開の確認までをサイト内で読めます。</p>
+                    <a href="helpdesk.html#case-share">対応の流れと返信文を見る</a>
                 </article>
                 <article class="value-card">
-                    <i class="fa-solid fa-folder-open" aria-hidden="true"></i><h3>部署ごとのアクセス権を確かめる</h3>
-                    <p>AIの案内を受けて本人がWindowsの仮想環境を操作。一般利用者として、自部署の共有でファイルを作成・読み取りでき、他部署の共有ではアクセスが拒否されることを確かめました。</p>
-                    <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-11-10-kvm-ad-client-access-gpo.md">Windowsでの操作結果</a>
+                    <i class="fa-solid fa-folder-open" aria-hidden="true"></i><h3>部署ごとのアクセス権を実機で確かめる</h3>
+                    <p>社内研修のWindows Server 2019と個人VMの両方で、共有フォルダのUNCパス接続や権限グループ変更・再サインインによるアクセス制御を確認しました。</p>
+                    <a href="helpdesk.html#case-windows">研修と個人VMの確認結果</a>
                 </article>
                 <article class="value-card">
                     <i class="fa-solid fa-network-wired" aria-hidden="true"></i><h3>「社内サイトが開きません」</h3>
-                    <p>サイト名で開けず、接続先を指定すると表示できた例です。Codexによる測定結果と、利用者への途中連絡の文面を掲載しています。</p>
-                    <a href="https://github.com/ns7jp/ns7jp.github.io/blob/main/learning-docs/network-triage-lab.md">接続条件ごとの結果と連絡例</a>
+                    <p>サイト名で開けず、接続先IPの直接指定で表示できた切り分け例です。条件ごとの比較表と利用者への途中連絡の文面をまとめています。</p>
+                    <a href="helpdesk.html#case-network">切り分け手順と連絡例を見る</a>
                 </article>
             </div>
+            <div class="summary-actions"><a href="helpdesk-tool.html" class="btn btn-primary">ブラウザで受付・引き継ぎツールを試す</a></div>
         </div>
     </section>
 
@@ -199,19 +191,28 @@
         <div class="container intro-grid">
             <div class="intro-text">
                 <h2 class="section-title"><span class="title-en">About</span><span class="title-jp" id="one-minute-summary-title">島田則幸について</span></h2>
-                <p>製造・物流などに約15年従事しました。物流の現場では、同僚の助言を受けて動線と帳票を見直し、自分の作業時間を1日約1時間短縮しました。<a href="https://github.com/ns7jp/ns7jp/blob/main/docs/business-improvement/picking-improvement.md">物流現場の改善記録</a></p>
-                <p>問い合わせの一次対応を第一志望とし、手順書と確認者のある環境でのPCセットアップ、IT事務、監視・運用補助も希望しています。</p>
-                <p>2026年10月7日からIT企業でトライアル就労・社内研修中です。勤務開始時期はご相談ください（2026年11月5日確認）。</p>
-                <a href="me.html" class="link-more">経歴・資格を見る <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                <p>製造・物流などに約15年従事しました。物流現場では新人向けの倉庫地図とチェックリストを作り、同僚の助言をもとに動線と帳票を見直して自分の作業時間を1日約1時間短縮しました。<a href="https://github.com/ns7jp/ns7jp/blob/main/docs/business-improvement/picking-improvement.md" target="_blank" rel="noopener noreferrer">物流現場の改善記録</a></p>
+                <p>社内ヘルプデスクの一次対応を第一志望とし、正社員として長期的に腰を据えて働ける環境を探しています。手順書と確認者のある環境でのPCキッティング、IT事務、監視・運用補助も希望しています。</p>
+                <p>2026年10月7日からIT企業でトライアル就労・社内研修中です。勤務開始時期はお気軽にご相談ください。</p>
+                <a href="me.html" class="link-more">経歴・資格を詳しく見る <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             </div>
-            <a href="project-brief.html" class="intro-image"><img src="image/server-monitor.png" alt="主作品Server Monitorの監視ダッシュボード。制作概要へ進む" width="1600" height="859" loading="lazy" decoding="async"></a>
+            <div class="intro-highlights" aria-label="主な実績と強みの要約">
+                <h3>主な実績・取得資格・研修</h3>
+                <ul class="intro-highlights-list">
+                    <li><i class="fa-solid fa-route" aria-hidden="true"></i><div><strong>現場の「分かりにくさ」を改善</strong>新人向け地図・チェックリスト作成、作業時間を1日約1時間短縮</div></li>
+                    <li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div><strong>IT基礎・言語の資格を取得</strong>ITパスポート、Python3実践・基礎、PHP8初級（基本情報技術者試験を学習中）</div></li>
+                    <li><i class="fa-solid fa-server" aria-hidden="true"></i><div><strong>企業研修での実機確認</strong>Windows Server 2019 共有権限、CentOS / Apache、Zabbix、Ansible演習</div></li>
+                    <li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><div><strong>誠実な記録と引き継ぎ</strong>確認した事実と未確認事項を分けて報告・相談する進め方を徹底</div></li>
+                </ul>
+                <a href="resume.html" class="link-more">1ページ履歴書（PDF印刷対応） <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
         </div>
     </section>
 
     <section class="recruiter-value" id="three-records" aria-labelledby="three-records-title">
         <div class="container">
-            <h2 class="section-title center"><span class="title-en">Three Records</span><span class="title-jp" id="three-records-title">Linuxの実習3例</span></h2>
-            <p class="plain-summary">2026年9月にAIの手順案内を受け、本人がVMを操作したLinuxの3事例です。結果と原画像を公開しています。別々の部分演習で、全構成の通し検証や独力での再現・説明は未確認です。</p>
+            <h2 class="section-title center"><span class="title-en">Linux Practice</span><span class="title-jp" id="three-records-title">運用・復旧に向けたLinux実習3例</span></h2>
+            <p class="plain-summary">ヘルプデスクの先の運用保守を見据え、AIの手順案内を受けながら本人のVM操作で確認した3事例です（原画像・ログ付き）。実行環境や未確認範囲の詳細は各記録と<a href="evidence-demo.html">動作確認の記録</a>にまとめています。</p>
             <div class="value-grid">
                 <article class="value-card">
                     <i class="fa-brands fa-linux" aria-hidden="true"></i><h3>Ubuntu：SSHの設定不備から復旧</h3>
@@ -220,16 +221,16 @@
                 </article>
                 <article class="value-card">
                     <i class="fa-solid fa-chart-line" aria-hidden="true"></i><h3>監視：停止と再開を画面で確認</h3>
-                    <p>アプリの手動停止・再開に合わせ、Prometheus / Grafanaで収集状態の1→0→1を確認しました。この値はメトリクス収集の成否です。</p>
+                    <p>アプリの手動停止・再開に合わせ、Prometheus / Grafanaでメトリクス収集状態の1→0→1を確認しました。</p>
                     <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-monitoring-practice.md" target="_blank" rel="noopener noreferrer">監視の結果と原画像</a>
                 </article>
                 <article class="value-card">
                     <i class="fa-solid fa-rotate-right" aria-hidden="true"></i><h3>復旧：アプリの自動再起動を確認</h3>
-                    <p>再起動回数0→1、PIDの変化、HTTP応答の復帰を確認しました。復帰2秒は1回の計測で、監視・通知を含む復旧時間ではありません。</p>
+                    <p>再起動回数0→1、PIDの変化、HTTP応答の復帰を確認し、停止から正常応答までの挙動を確かめました。</p>
                     <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-d1-practice.md" target="_blank" rel="noopener noreferrer">自動再起動の結果と原画像</a>
                 </article>
             </div>
-            <div class="summary-actions"><a href="evidence-demo.html#november-monitoring">11月の監視・ローカル通知・手動復旧</a><a href="evidence-demo.html#windows-lessons">補足：AD・WSUSの失敗から学んだこと</a></div>
+            <div class="summary-actions"><a href="evidence-demo.html#november-monitoring">11月の監視・ローカル通知・手動復旧</a><a href="infra-lab.html">サーバー構築の全体像を見る</a></div>
         </div>
     </section>
 
@@ -237,9 +238,9 @@
         <div class="container">
             <h2 class="section-title center"><span class="title-en">Details</span><span class="title-jp" id="details-title">詳しく見る</span></h2>
             <div class="summary-grid">
-                <div class="summary-card"><span class="summary-label">Project</span><h3>何を作ったか</h3><p>主作品の目的・構成・設計の工夫。</p><a href="project-brief.html">制作概要</a> ／ <a href="https://github.com/ns7jp/server">主作品のコード</a></div>
-                <div class="summary-card"><span class="summary-label">Skills</span><h3>どこまで確認したか</h3><p>技術ごとの操作・支援範囲と証拠。</p><a href="skills.html">スキルと確認範囲</a></div>
-                <div class="summary-card"><span class="summary-label">Career</span><h3>経歴と応募条件</h3><p>職歴・資格・希望条件と連絡先。</p><a href="resume.html">履歴書</a> ／ <a href="work-readiness.html">仕事の進め方</a></div>
+                <div class="summary-card"><span class="summary-label">Live Tool</span><h3>一次対応ツールを試す</h3><p>受付項目と切り分けチェックから返信文・引き継ぎ票を作成。</p><a href="helpdesk-tool.html">受付・引き継ぎツール</a> ／ <a href="works.html">作品一覧</a></div>
+                <div class="summary-card"><span class="summary-label">Skills</span><h3>スキルと確認範囲</h3><p>研修・個人実習ごとの確認内容と、運用・開発への学習例。</p><a href="skills.html">スキルと確認範囲</a> ／ <a href="project-brief.html">制作概要</a></div>
+                <div class="summary-card"><span class="summary-label">Career</span><h3>経歴と仕事の進め方</h3><p>職歴・資格・希望条件と、相談・報告で揃える情報。</p><a href="resume.html">履歴書</a> ／ <a href="work-readiness.html">仕事の進め方</a></div>
             </div>
         </div>
     </section>
@@ -256,15 +257,15 @@
             </div>
             <!-- フッター中央：各ページへのテキストリンク -->
             <div class="footer-nav">
-                <a href="me.html">自己紹介</a>
+                <a href="helpdesk.html">ヘルプデスク</a>
+                <a href="helpdesk-tool.html">受付ツール</a>
+                <a href="works.html">作品</a>
                 <a href="skills.html">スキル</a>
-                <a href="project-brief.html">制作概要</a>
                 <a href="infra-lab.html">サーバー構築</a>
-                <a href="demo.html">動作確認動画</a>
                 <a href="evidence-demo.html">動作確認の記録</a>
                 <a href="work-readiness.html">仕事の進め方</a>
-                <a href="works.html">作品</a>
                 <a href="resume.html">履歴書</a>
+                <a href="me.html">自己紹介</a>
                 <a href="contact.html">連絡先</a>
             </div>
             <!-- フッター右：SNS・メールアイコン -->

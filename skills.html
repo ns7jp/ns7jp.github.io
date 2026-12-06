@@ -61,14 +61,6 @@
 
     <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
 
-    <!-- ===== ローダー（読み込み中の演出） ===== -->
-    <div class="loader">
-        <div class="loader-content">
-            <div class="loader-spinner"></div>
-            <span>Welcome</span>
-        </div>
-    </div>
-
     <!-- ===== モバイル用メニュー切替ボタン ===== -->
     <button type="button" class="res-menu" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く"><svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="menu-icon-open" d="M4 6H20M4 12H20M4 18H20"></path><path class="menu-icon-close" d="M6 6L18 18M6 18L18 6"></path></svg></button>
 
@@ -82,7 +74,7 @@
         </p>
         <nav id="site-nav">
             <ul>
-                <li><a href="infra-lab.html"><i class="fa-solid fa-server" aria-hidden="true"></i><span>サーバー構築</span></a></li>
+                <li><a href="helpdesk.html"><i class="fa-solid fa-headset" aria-hidden="true"></i><span>ヘルプデスク</span></a></li>
                 <li><a href="works.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>作品</span></a></li>
                 <!-- 現在ページ「Skills」を active クラスで強調 -->
                 <li class="active"><a href="skills.html" aria-current="page"><i class="fa-solid fa-desktop" aria-hidden="true"></i><span>スキル</span></a></li>
@@ -107,31 +99,31 @@
     </section>
     <div class="page-content"><div class="container">
         <section class="skills-overview">
-            <p class="overview-text"><strong>社内ITサポートに向けて、問い合わせの聞き取り、設定の確認、記録を学んでいます。</strong>技術実習は研修・個人学習の記録です。AIの手順案内による本人操作と、CI・AI実行の結果を区別しています。文書・コード生成にもAIを利用し、本人の独力再現・説明は未確認です。</p>
-            <p><a href="https://github.com/ns7jp/ns7jp/blob/main/docs/skill-sheet.md" target="_blank" rel="noopener noreferrer">経歴を含むスキルシート</a> ／ <a href="https://github.com/ns7jp/ns7jp/blob/main/docs/resume.md#4-b-ポートフォリオにおける-ai-支援の範囲" target="_blank" rel="noopener noreferrer">AI支援の内訳</a></p>
+            <p class="overview-text"><strong>社内ITサポートに向けて、問い合わせの聞き取り・設定確認・引き継ぎ記録を軸に学んでいます。</strong>企業研修での実機確認、AIの手順案内を受けた個人VM操作、CI検証の結果を区別して掲載しています。</p>
+            <p><a href="helpdesk.html">一次対応の事例（サイト内）</a> ／ <a href="helpdesk-tool.html">受付・引き継ぎツール</a> ／ <a href="https://github.com/ns7jp/ns7jp/blob/main/docs/skill-sheet.md" target="_blank" rel="noopener noreferrer">経歴を含むスキルシート</a></p>
         </section>
 
         <section class="support-cases-section" id="support-cases" aria-labelledby="support-cases-title">
             <h2 class="section-heading"><span class="heading-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span><span class="heading-text" id="support-cases-title">問い合わせの聞き取り・確認・引き継ぎ</span></h2>
             <div class="soft-skills-grid" id="ticket-examples">
-                <div class="soft-skill-item"><h3>利用者への案内</h3><p>共有フォルダを開けない方に、必要な資料と期限を聞く模擬チケットです。権限担当への依頼内容と次に連絡する時刻を伝え、本人が資料を開けたかを確認します。</p><a href="https://github.com/ns7jp/ns7jp/blob/main/docs/helpdesk-intake.md">会話と対応記録の見本</a></div>
-                <div class="soft-skill-item"><h3>Windowsの共有アクセス</h3><p>AIの案内を受けて本人が仮想環境で操作しました。各部署の一般利用者でサインインし、自部署のファイルを作成・読み取りできることと、他部署の共有へのアクセス拒否を確かめました。</p><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-11-10-kvm-ad-client-access-gpo.md">アカウント別の試験結果</a></div>
-                <div class="soft-skill-item"><h3>ネットワークの一次切り分け</h3><p>サイト名で開けない場合と、接続先を指定して開ける場合を比較したCodexの検証です。利用者に何を伝え、担当者に何を依頼するかを整理しています。</p><a href="https://github.com/ns7jp/ns7jp.github.io/blob/main/learning-docs/network-triage-lab.md">接続条件の比較と連絡例</a></div>
+                <div class="soft-skill-item"><h3>利用者への案内</h3><p>共有フォルダを開けない方に必要な資料と期限を伺い、権限担当への依頼と次回連絡時刻の約束、業務再開確認までの流れを整理しています。</p><a href="helpdesk.html#case-share">対応の流れと返信例（サイト内）</a></div>
+                <div class="soft-skill-item"><h3>Windowsの共有アクセス</h3><p>社内研修のWindows Server 2019と個人VMの両方で、UNCパス接続、権限グループ変更、再サインイン後のアクセス制御を確認しました。</p><a href="helpdesk.html#case-windows">研修・個人VMの確認結果</a></div>
+                <div class="soft-skill-item"><h3>ネットワークの一次切り分け</h3><p>サイト名で開けない場合と接続先IPを直接指定した場合を比較し、利用者に伝える文面と担当者への依頼内容をまとめています。</p><a href="helpdesk.html#case-network">比較結果と連絡例（サイト内）</a></div>
             </div>
-            <p><a href="https://github.com/ns7jp/ns7jp.github.io/blob/main/learning-docs/support-scenarios.md">PCの動作が遅い場合など、その他の想定問い合わせと対応ログ例</a></p>
+            <p><a href="helpdesk-tool.html">一次対応・引き継ぎ票ジェネレーター（動作デモ）</a> ／ <a href="https://github.com/ns7jp/ns7jp.github.io/blob/main/learning-docs/support-scenarios.md" target="_blank" rel="noopener noreferrer">その他の想定問い合わせと対応ログ例</a></p>
         </section>
 
         <section class="technical-skills" aria-labelledby="technical-skills-title">
             <h2 class="section-heading"><span class="heading-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></span><span class="heading-text" id="technical-skills-title">技術と確認した範囲</span></h2>
             <p>小さい画面では、表を横にスクロールできます。</p>
             <div class="operation-table-wrap" role="region" aria-label="技術と確認範囲。横方向にスクロールできます" tabindex="0">
-                <table class="operation-table"><caption class="sr-only">技術、記録された操作、支援・実行環境、根拠</caption><thead><tr><th scope="col">技術</th><th scope="col">操作・確認したこと</th><th scope="col">実行者・支援範囲</th><th scope="col">記録</th></tr></thead><tbody>
-                    <tr><td>Ubuntu / SSH / UFW</td><td>固定IP・鍵認証等を設定。意図的なSSH設定不備を復元し、構文検査と鍵接続を確認。</td><td>AIの案内を受けた本人のVM操作。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-initial-build.md" target="_blank" rel="noopener noreferrer">初期構築</a> ／ <a href="https://github.com/ns7jp/ns7jp/blob/main/docs/evidence/featured-evidence.md" target="_blank" rel="noopener noreferrer">SSH復旧</a></td></tr>
-                    <tr><td>Windows Server / AD / WSUS</td><td>AD構築試験と復元を操作。復元後のSYSVOL欠損が残課題。WSUSは手順修正後の通し再試験が未実施でFAIL。</td><td>AIの案内を受けた本人のVM操作。独力での障害切り分けは未確認。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-02-ad-restore-drill.md" target="_blank" rel="noopener noreferrer">AD復元</a> ／ <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-wsus-sit04-sit06-root-cause.md" target="_blank" rel="noopener noreferrer">WSUS調査</a></td></tr>
-                    <tr><td>Docker / Prometheus / Grafana / Loki</td><td>9月の別々の演習で、起動・停止・再開、監視値の1→0→1、ログ検索と同じVM内の復元を確認。</td><td>AIの案内を受けた本人のVM操作。この9月の記録には通知受信や一連の運用試験を含みません。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-monitoring-practice.md" target="_blank" rel="noopener noreferrer">監視</a> ／ <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-loki-practice.md" target="_blank" rel="noopener noreferrer">ログ検索</a> ／ <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-restore-practice.md" target="_blank" rel="noopener noreferrer">復元</a></td></tr>
-                    <tr><td>Prometheus / Alertmanager</td><td>11月5日、KVMの7サービス部分構成で監視・ローカル通知・手動復旧・復旧通知を確認。</td><td>AI案内による本人操作。原画像・生ログは未収録。外部通知・全構成・独力再現・長期稼働は未確認。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-11-05-kvm-monitoring-notification.md" target="_blank" rel="noopener noreferrer">11月の監視・通知</a></td></tr>
-                    <tr><td>Ansible</td><td>VMで基盤設定の適用・再実行を記録。監視全体の構築とは別の検証。</td><td>AI支援を含むVM実測。独力再現は未確認。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-04-ansible-foundation-build.md" target="_blank" rel="noopener noreferrer">Ubuntu基盤</a></td></tr>
-                    <tr><td>GitHub Actions</td><td>2026年8月22日に構築・復旧等の23項目PASS。</td><td>使い捨てUbuntu上のCI実行。本人のVM操作や長期運用の実績には含めません。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-08-22-full-stack-e2e.md" target="_blank" rel="noopener noreferrer">CIの実行条件</a></td></tr>
+                <table class="operation-table"><caption class="sr-only">技術、記録された操作、支援・実行環境、根拠</caption><thead><tr><th scope="col">技術</th><th scope="col">操作・確認したこと</th><th scope="col">実行者・環境</th><th scope="col">記録</th></tr></thead><tbody>
+                    <tr><td>Windows Server 2019 / CentOS / Zabbix / Ansible</td><td>社内研修で共有フォルダ設定・UNCパス接続・権限削除による拒否、Apache表示、Zabbix通信、AnsibleによるNginx導入・自動起動を確認。</td><td>社内研修での実機確認。</td><td><a href="resume.html">履歴書（経歴欄）</a> ／ <a href="helpdesk.html#case-windows">共有権の確認</a></td></tr>
+                    <tr><td>Ubuntu / SSH / UFW</td><td>固定IP・鍵認証等を設定。意図的なSSH設定不備を復元し、構文検査と鍵接続を確認。</td><td>AI案内を受けた本人VM操作。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-initial-build.md" target="_blank" rel="noopener noreferrer">初期構築</a> ／ <a href="https://github.com/ns7jp/ns7jp/blob/main/docs/evidence/featured-evidence.md" target="_blank" rel="noopener noreferrer">SSH復旧</a></td></tr>
+                    <tr><td>Windows Server / AD / WSUS</td><td>AD構築・復元や部署別共有アクセスを確認。復元後のSYSVOL欠損・WSUS再試験（FAIL）を残課題として記録。</td><td>AI案内を受けた本人VM操作。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-11-10-kvm-ad-client-access-gpo.md" target="_blank" rel="noopener noreferrer">部署別アクセス</a> ／ <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-02-ad-restore-drill.md" target="_blank" rel="noopener noreferrer">AD復元</a></td></tr>
+                    <tr><td>Docker / Prometheus / Grafana / Loki / Alertmanager</td><td>停止・再開に伴う監視値の1→0→1、ログ検索、同一VM内でのローカル通知・手動復旧・復旧通知を確認。</td><td>AI案内を受けた本人VM操作（部分構成）。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-08-lab-base01-monitoring-practice.md" target="_blank" rel="noopener noreferrer">監視</a> ／ <a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-11-05-kvm-monitoring-notification.md" target="_blank" rel="noopener noreferrer">通知・手動復旧</a></td></tr>
+                    <tr><td>Ansible</td><td>VMで基盤設定の適用・再実行を記録。</td><td>AI支援を含む本人VM実測。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-04-ansible-foundation-build.md" target="_blank" rel="noopener noreferrer">Ubuntu基盤</a></td></tr>
+                    <tr><td>GitHub Actions（CI）</td><td>使い捨てUbuntu環境で構築・復旧等の23項目自動テストPASS。</td><td>CI自動実行（本人操作とは区別）。</td><td><a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-08-22-full-stack-e2e.md" target="_blank" rel="noopener noreferrer">CIの実行条件</a></td></tr>
                 </tbody></table>
             </div>
         </section>
@@ -157,11 +149,13 @@
                 <span class="logo-sub">Portfolio</span>
             </div>
             <div class="footer-nav">
-                <a href="me.html">自己紹介</a>
-                <a href="skills.html">スキル</a>
-                <a href="infra-lab.html">サーバー構築</a>
+                <a href="helpdesk.html">ヘルプデスク</a>
+                <a href="helpdesk-tool.html">受付ツール</a>
                 <a href="works.html">作品</a>
+                <a href="skills.html" aria-current="page">スキル</a>
+                <a href="infra-lab.html">サーバー構築</a>
                 <a href="resume.html">履歴書</a>
+                <a href="me.html">自己紹介</a>
                 <a href="contact.html">連絡先</a>
             </div>
             <div class="footer-social">

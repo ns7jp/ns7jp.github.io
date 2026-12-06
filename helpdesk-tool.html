@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ブラウザ上で動かせる社内ヘルプデスク向け一次対応・引き継ぎ票ジェネレーター。問い合わせ内容と切り分けチェックから、利用者への連絡文と上位担当への引き継ぎ票を自動生成します。">
+    <meta name="author" content="Noriyuki Shimada">
+    <meta name="theme-color" content="#2C3E50">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ns7jp.github.io/helpdesk-tool.html">
+
+    <meta property="og:title" content="一次対応・引き継ぎ票ジェネレーター（動作デモ） | 島田則幸のポートフォリオ">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ns7jp.github.io/helpdesk-tool.html">
+    <meta property="og:image" content="https://ns7jp.github.io/image/me.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="716">
+    <meta property="og:image:alt" content="青とオレンジの光の筋が中央に集まる、ポートフォリオのイメージ画像">
+    <meta property="og:site_name" content="島田則幸のポートフォリオ">
+    <meta property="og:description" content="社内ヘルプデスクの受付項目と切り分けチェックを選ぶと、利用者への返信文と上位担当への引き継ぎ票をその場で生成・コピーできるWebツールです。">
+    <meta property="og:locale" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="一次対応・引き継ぎ票ジェネレーター（動作デモ） | 島田則幸">
+    <meta name="twitter:description" content="問い合わせ一次対応の聞き取り漏れを防ぎ、利用者返信文とエスカレーション票を同時に作成できるブラウザツール。">
+    <meta name="twitter:image" content="https://ns7jp.github.io/image/me.jpg">
+    <meta name="twitter:image:alt" content="青とオレンジの光の筋が中央に集まる、ポートフォリオのイメージ画像">
+
+    <title>一次対応・引き継ぎ票ジェネレーター | 島田則幸のポートフォリオ</title>
+
+    <script src="js/main.js?v=20261206-1" defer></script>
+    <script src="js/helpdesk-tool.js?v=20261206-1" defer></script>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css?v=20261113-1">
+    <link rel="stylesheet" href="css/work-readiness.css?v=20260826-1">
+    <link rel="stylesheet" href="css/helpdesk.css?v=20261206-1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "社内ヘルプデスク 一次対応・引き継ぎ票ジェネレーター",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web Browser",
+          "url": "https://ns7jp.github.io/helpdesk-tool.html",
+          "author": { "@type": "Person", "name": "島田則幸", "url": "https://ns7jp.github.io/" },
+          "description": "問い合わせの聞き取り項目と一次切り分けチェックから、利用者への返信文と上位担当への引き継ぎ票を生成するブラウザツール"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Top", "item": "https://ns7jp.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "ヘルプデスク", "item": "https://ns7jp.github.io/helpdesk.html" },
+            { "@type": "ListItem", "position": 3, "name": "一次対応・引き継ぎツール", "item": "https://ns7jp.github.io/helpdesk-tool.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
+
+    <button type="button" class="res-menu" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く"><svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="menu-icon-open" d="M4 6H20M4 12H20M4 18H20"></path><path class="menu-icon-close" d="M6 6L18 18M6 18L18 6"></path></svg></button>
+
+    <header>
+        <p class="logo">
+            <a href="index.html">
+                <span class="logo-main">島田則幸のポートフォリオ</span>
+                <span class="logo-sub">Noriyuki Shimada's Portfolio</span>
+            </a>
+        </p>
+        <nav id="site-nav">
+            <ul>
+                <li class="active"><a href="helpdesk.html" aria-current="location"><i class="fa-solid fa-headset" aria-hidden="true"></i><span>ヘルプデスク</span></a></li>
+                <li><a href="works.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>作品</span></a></li>
+                <li><a href="skills.html"><i class="fa-solid fa-desktop" aria-hidden="true"></i><span>スキル</span></a></li>
+                <li><a href="resume.html"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><span>履歴書</span></a></li>
+                <li><a href="me.html"><i class="fa-solid fa-user" aria-hidden="true"></i><span>自己紹介</span></a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-file-signature" aria-hidden="true"></i><span>連絡先</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="page-hero hd-hero" style="background-image: url('image/works.jpg');">
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <h1 class="page-title">
+                    <span class="title-en">Live Tool Demo</span>
+                    <span class="title-jp">一次対応・引き継ぎ票ジェネレーター</span>
+                </h1>
+            </div>
+        </section>
+
+        <div class="page-content hd-content">
+            <div class="container">
+                <nav class="lab-subnav" aria-label="ヘルプデスク関連ページの案内">
+                    <a href="helpdesk.html"><i class="fa-solid fa-headset" aria-hidden="true"></i> 一次対応の事例</a>
+                    <a href="helpdesk-tool.html" class="active" aria-current="page"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> 受付・引き継ぎツール（動作デモ）</a>
+                    <a href="work-readiness.html"><i class="fa-solid fa-people-group" aria-hidden="true"></i> 仕事の進め方</a>
+                    <a href="works.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> 作品一覧</a>
+                </nav>
+
+                <section class="hd-lead-card" aria-labelledby="tool-intro-title">
+                    <span class="case-label">ブラウザ完結の動作デモ / 通信・保存なし</span>
+                    <h2 id="tool-intro-title">聞き取り漏れを防ぎ、返信文と引き継ぎ票を同時に整える</h2>
+                    <p>社内ヘルプデスクの一次対応では、「業務の期限」「エラー表示の事実」「他端末での再現有無」を聞き漏らすと、上位担当への差し戻しや利用者の待ち時間増加につながります。定番4ケースのプリセットを選ぶか内容を編集して、出力結果とチェック機能をお試しください。</p>
+                    <p style="font-size:1.35rem; margin-bottom:0;">※入力内容はブラウザ内のみで処理され、外部へ送信されません。実際の業務では個人情報や機密情報の取り扱いにご注意ください。</p>
+                </section>
+
+                <section class="hd-section" aria-labelledby="tool-workspace-title">
+                    <h2 class="sr-only" id="tool-workspace-title">受付入力と生成結果</h2>
+                    <div class="tool-presets" role="group" aria-label="想定問い合わせのプリセット">
+                        <button type="button" class="tool-preset-btn active" data-preset="share" aria-pressed="true"><i class="fa-solid fa-folder-closed" aria-hidden="true"></i> 共有フォルダ不可</button>
+                        <button type="button" class="tool-preset-btn" data-preset="network" aria-pressed="false"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> 社内サイト不可</button>
+                        <button type="button" class="tool-preset-btn" data-preset="slow" aria-pressed="false"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> PC動作が重い</button>
+                        <button type="button" class="tool-preset-btn" data-preset="password" aria-pressed="false"><i class="fa-solid fa-lock" aria-hidden="true"></i> アカウントロック</button>
+                    </div>
+
+                    <div class="tool-layout">
+                        <div class="tool-panel">
+                            <h2><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> 1. 受付内容と一次確認</h2>
+                            <div class="tool-form-grid">
+                                <div class="tool-field">
+                                    <label for="hd-category">問い合わせ種別</label>
+                                    <input type="text" id="hd-category">
+                                </div>
+                                <div class="tool-field">
+                                    <label for="hd-requester">申告者（部署・氏名）</label>
+                                    <input type="text" id="hd-requester">
+                                </div>
+                                <div class="tool-field tool-field--full">
+                                    <label for="hd-target">対象（フォルダパス / URL / 端末名）</label>
+                                    <input type="text" id="hd-target">
+                                </div>
+                                <div class="tool-field">
+                                    <label for="hd-deadline">業務上の期限・緊急度</label>
+                                    <input type="text" id="hd-deadline">
+                                </div>
+                                <div class="tool-field">
+                                    <label for="hd-next-contact">利用者への次回連絡予定</label>
+                                    <input type="text" id="hd-next-contact">
+                                </div>
+                                <div class="tool-field tool-field--full">
+                                    <label for="hd-symptom">現象（困っていること）</label>
+                                    <textarea id="hd-symptom"></textarea>
+                                </div>
+                                <div class="tool-field">
+                                    <label for="hd-error">エラー表示（画面の事実）</label>
+                                    <input type="text" id="hd-error">
+                                </div>
+                                <div class="tool-field">
+                                    <label for="hd-scope">影響範囲（本人のみ / 周囲も）</label>
+                                    <input type="text" id="hd-scope">
+                                </div>
+                                <div class="tool-field">
+                                    <label for="hd-escalation-to">引き継ぎ先担当</label>
+                                    <input type="text" id="hd-escalation-to">
+                                </div>
+                                <div class="tool-field">
+                                    <label for="hd-request-action">上位担当への依頼内容</label>
+                                    <input type="text" id="hd-request-action">
+                                </div>
+                            </div>
+
+                            <fieldset class="tool-fieldset">
+                                <legend>一次切り分けチェック（確認済みにチェック）</legend>
+                                <div class="tool-checklist" id="hd-checklist"></div>
+                            </fieldset>
+
+                            <div class="tool-actions">
+                                <button type="button" class="btn btn-outline-dark" id="hd-reset-btn">プリセット値に戻す</button>
+                            </div>
+                        </div>
+
+                        <div class="tool-panel">
+                            <h2><i class="fa-solid fa-file-export" aria-hidden="true"></i> 2. 生成結果（そのままコピー可能）</h2>
+
+                            <div class="tool-readiness-box">
+                                <div class="tool-readiness-header">
+                                    <span>引き継ぎ前の確認充足度</span>
+                                    <span id="hd-readiness-score">0 / 5 項目確認済み</span>
+                                </div>
+                                <div class="tool-meter" aria-hidden="true">
+                                    <div class="tool-meter-fill" id="hd-readiness-bar"></div>
+                                </div>
+                                <p class="tool-readiness-note" id="hd-readiness-note"></p>
+                            </div>
+
+                            <div class="tool-output-block">
+                                <div class="tool-output-header">
+                                    <h3>利用者への一次返信・途中連絡</h3>
+                                    <button type="button" class="tool-copy-btn" id="hd-copy-reply"><i class="fa-regular fa-copy" aria-hidden="true"></i> コピー</button>
+                                </div>
+                                <pre class="tool-output-pre" id="hd-reply-output"></pre>
+                            </div>
+
+                            <div class="tool-output-block">
+                                <div class="tool-output-header">
+                                    <h3>上位担当への引き継ぎ票</h3>
+                                    <button type="button" class="tool-copy-btn" id="hd-copy-handoff"><i class="fa-regular fa-copy" aria-hidden="true"></i> コピー</button>
+                                </div>
+                                <pre class="tool-output-pre" id="hd-handoff-output"></pre>
+                            </div>
+
+                            <p id="hd-copy-status" class="tool-readiness-note" role="status" aria-live="polite" style="margin-top:12px;"></p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-main">Noriyuki Shimada</span>
+                <span class="logo-sub">Portfolio</span>
+            </div>
+            <div class="footer-nav">
+                <a href="helpdesk.html">ヘルプデスク</a>
+                <a href="helpdesk-tool.html" aria-current="page">受付ツール</a>
+                <a href="works.html">作品</a>
+                <a href="skills.html">スキル</a>
+                <a href="infra-lab.html">サーバー構築</a>
+                <a href="resume.html">履歴書</a>
+                <a href="me.html">自己紹介</a>
+                <a href="contact.html">連絡先</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://github.com/ns7jp" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="mailto:net7jp@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>&copy; 2026 Noriyuki Shimada's Portfolio. All rights reserved.</small>
+            <small class="footer-ai-disclosure">このサイトと関連作品は、文書・コードの作成にAI（Claude・Codex）の支援を大きく受けています。<a href="https://github.com/ns7jp/ns7jp/blob/main/docs/ai-usage.md" target="_blank" rel="noopener noreferrer">AIの支援範囲と確認状況</a></small>
+        </div>
+    </footer>
+</body>
+</html>
