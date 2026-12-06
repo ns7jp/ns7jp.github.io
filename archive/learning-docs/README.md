@@ -7,7 +7,7 @@
 ## 迷ったら、この順番で始める
 
 1. **意味を知る:** [学習ページの最初の一歩](https://ns7jp.github.io/learning-path.html#first-step)で、要求が入口のnginxからappへ届き、返答が戻る流れを読む。
-2. **小さく動かす:** [主作品の初回手順](https://github.com/ns7jp/server/blob/main/docs/beginner-learning-guide.md)で、専用Ubuntuの準備から2サービスの起動・認証・停止・再開まで進める。
+2. **小さく動かす:** [主作品の初回手順](https://github.com/ns7jp/server/blob/main/archive/beginner-learning-guide.md)で、専用Ubuntuの準備から2サービスの起動・認証・停止・再開まで進める。
 3. **結果を確かめる:** 期待したHTTPコードと自分の実際の応答を比べ、日時・環境・コードの版と一緒に記録する。
 4. **1分で説明する:** [学習ページの説明練習](https://ns7jp.github.io/learning-path.html#explain)に、目的・自分の操作・結果の根拠・未実施を書く。
 
@@ -17,7 +17,7 @@
 
 | 資料 | 使う目的 | 小さい構成の実習後に開く場面 |
 | --- | --- | --- |
-| [主作品 `server` の Level 0〜5](https://github.com/ns7jp/server/blob/main/docs/learning-path.md) | 主作品を起動・監視・自動化・障害対応まで進める実行の道筋 | 主作品を続けるときの基本の入口 |
+| [主作品 `server` の Level 0〜5](https://github.com/ns7jp/server/blob/main/archive/learning-path.md) | 主作品を起動・監視・自動化・障害対応まで進める実行の道筋 | 主作品を続けるときの基本の入口 |
 | この目次の8段階 | VM本体のOS・SSH・Firewall・設計・引き渡しを補う教材 | 主作品で不足した基礎を練習したいとき |
 | [教材リポジトリ `learning` の学習計画](https://github.com/ns7jp/learning/blob/main/docs/learning-plan/README.md) | 学ぶ順番と振り返りを管理する | 計画と次の課題を整理するとき |
 

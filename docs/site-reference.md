@@ -18,7 +18,7 @@
 | 順番 | やること | 次へ進める目安 |
 | --- | --- | --- |
 | 1. 理解 | [通信の流れと部品の役割](https://ns7jp.github.io/learning-path.html#first-step)を読む | 要求がどこを通り、どこから返るか言える |
-| 2. 実習 | [主作品の初回手順](https://github.com/ns7jp/server/blob/main/docs/beginner-learning-guide.md)で準備・起動・停止・再開する | 専用Ubuntuで2サービスの状態を記録できる |
+| 2. 実習 | [主作品の初回手順](https://github.com/ns7jp/server/blob/main/archive/beginner-learning-guide.md)で準備・起動・停止・再開する | 専用Ubuntuで2サービスの状態を記録できる |
 | 3. 確認 | 学習ページの期待値と、自分のHTTP応答を比べる | 認証なしの401も想定した結果だと説明できる |
 | 4. 説明 | [4行の記録と1分説明](https://ns7jp.github.io/learning-path.html#explain)を自分の結果で埋める | 目的・操作・根拠・未実施を言える |
 
@@ -31,7 +31,7 @@
 - **2026年9月1日〜10月1日・本人PC上のVMで確認:** Windows Server 2022 の AD 構築・試験（必須31項目PASS）と WSUS 構築（判定FAIL）、Ubuntu Serverの手作業での初期構築、監視・ログ復元・アプリの自動再起動の部分演習、新しいVMでのSSH鍵認証（接続の成功は本人の報告）とDocker最小構成を、AIの手順案内を受けて本人が操作して確かめました（[証跡台帳](https://github.com/ns7jp/server/blob/main/docs/evidence/README.md)）。
 - **2026年9月4日・本人PC上のVMで確認:** [Ubuntuの基盤構築](https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-04-ansible-foundation-build.md)では、Hyper-V上のVMへAnsibleの`foundation.yml`を適用し、基本設定・Docker・再実行時の変更なしを確認しました。[AlmaLinux 9.7への適用](https://github.com/ns7jp/server/blob/main/docs/evidence/2026-09-04-ansible-foundation-el9-build.md)では、以前使ったVMを再利用して同じ基盤の適用と再実行を確認しました。AlmaLinuxの新規構築やSSHだけを公開する状態は未証明です。いずれも監視システム全体の構築完了や実務経験を示す記録ではありません。
 
-- **WSL2での保存記録:** 監視、ログ確認、サービスの復旧、ネットワーク障害の原因調査の記録があります。D-1と二セグメント障害ラボは実行者が記載されていないため、本人の操作経験としては扱いません（[実施者の区分](https://github.com/ns7jp/server/blob/main/docs/project-reference.md#ai-の利用について)）。
+- **WSL2での保存記録:** 監視、ログ確認、サービスの復旧、ネットワーク障害の原因調査の記録があります。D-1と二セグメント障害ラボは実行者が記載されていないため、本人の操作経験としては扱いません（[実施者の区分](https://github.com/ns7jp/server/blob/main/archive/project-reference.md#ai-の利用について)）。
 - **2026年8月のGitHub上の自動テストで確認:** テストのたびに作り直す一時的なUbuntu環境で、構築から復旧までの23項目すべてに合格しました。前の版へ戻すテストも行いました。対象版と実行日は下の技術記録に記載しています。
 - **AI支援の練習環境で確認:** 仮想環境や、コンテナ（アプリを動かすのに必要なものを一式まとめた軽い箱）を使った追加演習です。独立した実機での構築実績ではありません。
 - **この旧READMEで未実施としていた範囲:** 独立サーバーでの72時間稼働と再起動後の確認（手元の仮想マシンでOSだけを再起動した確認は2026年9月7〜8日に実施）、Slack（業務用チャットツール）への実通知、AWS（Amazonが提供するクラウドサービス）環境の作成・削除、別サーバーへの復元、本番通信などです。
@@ -47,7 +47,7 @@
 - [前の版へ戻すテスト](https://github.com/ns7jp/server/actions/runs/32611251044): PR（プルリクエスト。変更をまとめて取り込んでもらうための申請）#77の途中のコード `84e1492` から、前の版 `59aa88e` へ戻せることを確認しました。PR #77自体は、後にmainへ取り込みました。ただしこの結果は、取り込んだ後のmainで同じテストをもう一度実行したものではありません。
 - 2026年8月24日の追加演習はAI支援の仮想・コンテナ環境で行いました。B-2 / B-3は本人のWSL2 + Dockerで動かせる構成ですが、本人の環境ではまだ通して実行していないため、面談で再現できるとは約束していません。
 - 2026年8月25日はAlmaLinux / Rocky Linux 9系向けのAnsible設定をコンテナ上で確認しました。実機AlmaLinuxサーバーでの結果ではありません。
-- 公開中の2分15秒映像は、2026年8月18日・19日の画面と復旧ログを再構成したものです。実操作を最初から最後まで連続録画した映像ではありません。収録方法は[収録ガイド](https://github.com/ns7jp/server/blob/main/docs/demo-capture-guide.md)に分けています。
+- 公開中の2分15秒映像は、2026年8月18日・19日の画面と復旧ログを再構成したものです。実操作を最初から最後まで連続録画した映像ではありません。収録方法は[収録ガイド](https://github.com/ns7jp/server/blob/main/archive/demo-capture-guide.md)に分けています。
 
 </details>
 

@@ -93,7 +93,7 @@ GitHub上の自動テスト（決めた確認項目を機械が自動で実行�
 
 24時間・72時間の連続動作を試します。そのうえで、分かっている制約、復旧条件、引き継ぎチェックリストを、実際の結果に合わせて更新します。AIの案内なしでの再構築と、第三者による手順の確認も残っています。
 
-[実機検証手順](https://github.com/ns7jp/server/blob/main/docs/build-package/10-host-bringup-and-acceptance.md) / [制作概要へ戻る](https://ns7jp.github.io/project-brief.html)
+[実機検証手順](https://github.com/ns7jp/server/blob/main/archive/build-package/10-host-bringup-and-acceptance.md) / [制作概要へ戻る](https://ns7jp.github.io/project-brief.html)
 
 ## 再起動確認の補足
 

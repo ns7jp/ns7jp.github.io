@@ -16,7 +16,7 @@
 | 2026-08-22 | CI・Docker導入済み一時Ubuntu | [構築から復旧までの23項目合格](https://github.com/ns7jp/server/blob/4a292026b569dd1a522c0f2913b4ad40aeccebe7/docs/evidence/2026-08-22-full-stack-e2e.md)。監視10＋通知確認1サービス、Dockerの読取り成功・書込み拒否・ログ到達を含む |
 | 2026-08-23 | CI・一時環境 | [指定した前の版への切り戻し](https://github.com/ns7jp/server/actions/runs/32611251044)。継続利用する独立サーバーでの受入試験ではありません |
 
-D-1の実行者区分は[主作品の記載](https://github.com/ns7jp/server/blob/main/docs/project-reference.md)に従っています。8月18日・19日の画面とログを再構成した[動画](https://ns7jp.github.io/demo.html)は、連続した操作録画ではありません。
+D-1の実行者区分は[主作品の記載](https://github.com/ns7jp/server/blob/main/archive/project-reference.md)に従っています。8月18日・19日の画面とログを再構成した[動画](https://ns7jp.github.io/demo.html)は、連続した操作録画ではありません。
 
 ### 本人が操作した基盤構築
 
@@ -42,7 +42,7 @@ UbuntuまたはRHEL系の練習用VMを用意します。WSL2でも一部を試�
 - **構築後確認・障害試験：**まず、サービスが動いているか、ポート待受（外からの通信を受け付けている状態）になっているかを確認します。そのうえでD-1（プロセス停止）演習を行い、異常に気づくまでの時間と復旧までの時間を記録します。止まったときに何秒で戻せるかを数字で言えるようにするためです。
 - **ロールバック・作業終了：**問題があれば、変更前のcommit（変更履歴の1点）まで戻します。これがロールバック（元の状態へ戻すこと）です。最後に結果票とログを保存し、作業結果報告書へ写して作業を終えます。
 
-[詳細な構築手順](https://github.com/ns7jp/server/blob/main/docs/build-package/05-build-procedure.md)／[12種類の構築資料](https://ns7jp.github.io/infra-lab.html#deliverables-title)
+[詳細な構築手順](https://github.com/ns7jp/server/blob/main/archive/build-package/05-build-procedure.md)／[12種類の構築資料](https://ns7jp.github.io/infra-lab.html#deliverables-title)
 
 ## 工程ごとの記録の読み方
 

@@ -9,7 +9,7 @@
 | 次に行う練習 | 用意する環境 | 進む場所 |
 |---|---|---|
 | ファイルを作り、コピーして確かめる | 自分専用のWSL2 Ubuntu、またはUbuntu VM。Ubuntuの端末で実行する | [CUIの最初の30分](./first-30-minutes.md) |
-| 主作品の小さい構成を動かす | 主作品の入門手順に書かれたUbuntu・Docker・Composeの条件を確認する。WSL2の場合もDockerが使える状態が別途必要 | [主作品 server の入門手順](https://github.com/ns7jp/server/blob/main/docs/beginner-learning-guide.md) |
+| 主作品の小さい構成を動かす | 主作品の入門手順に書かれたUbuntu・Docker・Composeの条件を確認する。WSL2の場合もDockerが使える状態が別途必要 | [主作品 server の入門手順](https://github.com/ns7jp/server/blob/main/archive/beginner-learning-guide.md) |
 | 8段階でOS構築から復元まで進める | Step 0・1はWSL2でも準備できる。Step 2以降は、再起動・直接画面での復旧・スナップショットを使える専用のUbuntu VM | [8段階ハンズオン](./lab-guide.md) |
 
 ファイル操作の完了、小さい構成の動作確認、8段階全体の修了は、それぞれ別の到達点です。実際に試した環境と範囲を記録します。

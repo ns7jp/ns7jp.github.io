@@ -53,10 +53,10 @@ B-4の3項目は環境の制約で未実施です。220M→457Mは利用でき�
 
 [原記録](https://github.com/ns7jp/server/blob/0d82d6865db8f5198bb16bc44b670b97ffb4726f/docs/drills/logs/2026-08-19-D-1.md)には、最初は停止後に自動復旧せず5分で中止し、停止方法を変更した経緯が残っています。2回目は古いコードを使用していたことが判明。対象コードをそろえた3回目で13秒の復旧を確認しました。途中のnginxの名前解決失敗やWSL2のマウント設定の問題も原記録にあります。
 
-このWSL2の記録は実行者が未記載であり、[主作品の区分](https://github.com/ns7jp/server/blob/main/docs/project-reference.md)に従い本人操作の実績には加えません。8月22日のCIでの1秒復旧とは別環境・別日付の結果です。
+このWSL2の記録は実行者が未記載であり、[主作品の区分](https://github.com/ns7jp/server/blob/main/archive/project-reference.md)に従い本人操作の実績には加えません。8月22日のCIでの1秒復旧とは別環境・別日付の結果です。
 
 ## 2分15秒の動作確認動画
 
-[動画を見る](https://ns7jp.github.io/demo.html)／[連続撮影の手順案](https://github.com/ns7jp/server/blob/main/docs/demo-capture-guide.md)
+[動画を見る](https://ns7jp.github.io/demo.html)／[連続撮影の手順案](https://github.com/ns7jp/server/blob/main/archive/demo-capture-guide.md)
 
 8月18日・19日の画面とログを再構成した映像です。連続した操作録画ではなく、8月22日の自動テストやSlack実通知は含みません。
