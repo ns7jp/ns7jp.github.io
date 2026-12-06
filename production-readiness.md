@@ -11,7 +11,7 @@ Lab では「学習しやすさ」「公開しやすさ」「安全に読める�
 | Lab の状態 | 本番で足すもの | 理由 |
 |---|---|---|
 | Prometheus + Grafana + Loki + 4 アラート | Alertmanager / 通知先 / 抑止 / エスカレーション | アラートを見えるだけでなく、担当者へ届く状態にする |
-| 固定しきい値 | ベースライン収集 / SLO / エラーバジェット ([具体例](./support-docs/slo-error-budget.md)) | 環境ごとの正常値に合わせる |
+| 固定しきい値 | ベースライン収集 / SLO / エラーバジェット ([具体例](./archive/support-docs/slo-error-budget.md)) | 環境ごとの正常値に合わせる |
 | node_exporter 単体 | blackbox_exporter / windows_exporter / アプリメトリクス | 外形監視とOS別監視を追加する |
 | Loki + Alloy（server-monitor で実装） | retention 90 日 / S3 オブジェクトストレージ / X-Scope-OrgID 認証 | ログの長期保管とテナント分離（`monitoring-stack/` の Loki + Promtail はアーカイブ済みの初期構成） |
 | Metrics + Logs のみ | Traces (OpenTelemetry / Tempo) | 観測性の三本柱を揃える |
@@ -62,7 +62,7 @@ route:
 | Cloud | AWS Backup、世代管理、暗号化、別アカウント保管 |
 | **副系切替** | AD FSMO 移譲、DFS Namespace ターゲット切替、DB レプリカ昇格、VIP（Keepalived）、DNS TTL 短縮 → 切替 → 戻し |
 
-バックアップは取得成否だけでなく、**戻せること** を月次で、**副系に切れること** を年次の DR ドリルで証明します。手順の具体例は [Failover Runbook](./support-docs/failover-runbook.md) を参照。
+バックアップは取得成否だけでなく、**戻せること** を月次で、**副系に切れること** を年次の DR ドリルで証明します。手順の具体例は [Failover Runbook](./archive/support-docs/failover-runbook.md) を参照。
 
 ---
 
@@ -78,7 +78,7 @@ route:
 | 検証 | 期待結果、確認結果、利用者確認 |
 | クローズ | 添付証跡、残課題、再発防止、ナレッジ更新 |
 
-AD / M365 の具体例は [support-docs/ad-m365-change-case.md](./support-docs/ad-m365-change-case.md) にまとめています。
+AD / M365 の具体例は [support-docs/ad-m365-change-case.md](./archive/support-docs/ad-m365-change-case.md) にまとめています。
 
 ---
 
@@ -108,11 +108,11 @@ AD / M365 の具体例は [support-docs/ad-m365-change-case.md](./support-docs/a
 |---|---|---|
 | P1 | Alertmanager + 通知先 + Runbook link | 障害検知から初動までをつなぐ |
 | P1 | Secrets / Vault / SSO | 公開サンプルから本番運用へ移る際の最低条件 |
-| P1 | リストアテスト記録 + 年次 DR ドリル（[Failover Runbook](./support-docs/failover-runbook.md) 実行） | バックアップ・副系切替の実効性を示す |
+| P1 | リストアテスト記録 + 年次 DR ドリル（[Failover Runbook](./archive/support-docs/failover-runbook.md) 実行） | バックアップ・副系切替の実効性を示す |
 | ~~P1~~ | ~~CIS Benchmark 自動監査（OpenSCAP / Lynis）を playbook 適用先にも広げる~~ | 対応済み。`infra-check.yml` の `lynis-audit`（CI runner 単体）に加え、`playbook-lynis-audit` ジョブで `ansible/playbook.yml` を CI runner に実際に適用し、Lynis の hardening index を before/after で比較（[現状マッピング](./ansible/cis-benchmark-mapping.md) §8 参照）。実サーバー / VM への適用結果を保証するものではない点は引き続き注意（本番化候補） |
 | P2 | CloudTrail / Flow Logs / GuardDuty | クラウド監査と検知を補う |
 | P2 | CI失敗をマージ必須（required）チェック化 | ansible-lint は最高プロファイル `production` に到達済み（[.ansible-lint](./.ansible-lint) / [infra-check.yml](./.github/workflows/infra-check.yml)、`collections:` キーワード廃止と FQCN 統一も対応）。Terraform `validate` も CI で実行済み。残るのは CI失敗時にマージをブロックできる状態（branch protection の required checks 化）にすること |
-| ~~P3~~ | ~~SLO / Error Budget~~ | 対応済み。[SLO / Error Budget](./support-docs/slo-error-budget.md) で Lab サービスの SLI → SLO → Error Budget → 運用判断までを具体例つきで整理済み |
+| ~~P3~~ | ~~SLO / Error Budget~~ | 対応済み。[SLO / Error Budget](./archive/support-docs/slo-error-budget.md) で Lab サービスの SLI → SLO → Error Budget → 運用判断までを具体例つきで整理済み |
 
 ---
 
@@ -124,10 +124,10 @@ AD / M365 の具体例は [support-docs/ad-m365-change-case.md](./support-docs/a
 - [Monitoring Stack（アーカイブ）](./monitoring-stack/) — 学習用の初期構成。現行は [server-monitor](https://github.com/ns7jp/server)（Prometheus + Grafana + Loki + Alloy）
 - [Ansible Playbook](./ansible/) / [CIS Benchmark マッピング](./ansible/cis-benchmark-mapping.md) — 業界標準への対応表
 - [Infra Evidence](./infra-evidence/) — 検証コマンドサンプル + 失敗→修正対比
-- [SLO / Error Budget](./support-docs/slo-error-budget.md) — 運用品質の数値設計（具体例）
-- [チケット分類](./support-docs/ticket-taxonomy.md) — ITIL 4 区分の受付テンプレ
-- [物理層](./support-docs/office-it-physical-layer.md) — ラック / LAN / UPS / 複合機
-- [M365 ポリシー定義](./support-docs/m365-policy-examples/) — Intune / 条件付きアクセス / Defender JSON
-- [Backup / Restore Runbook](./support-docs/backup-restore-runbook.md) — RTO / RPO / DR ドリル計画
-- [Failover Runbook](./support-docs/failover-runbook.md) — AD / ファイル / DB / VIP / DNS の副系切替手順
-- [ネットワーク切り分け証跡](./support-docs/network-triage-evidence.md) — L2-L7 を機械的に当てるコマンドと出力例
+- [SLO / Error Budget](./archive/support-docs/slo-error-budget.md) — 運用品質の数値設計（具体例）
+- [チケット分類](./archive/support-docs/ticket-taxonomy.md) — ITIL 4 区分の受付テンプレ
+- [物理層](./archive/support-docs/office-it-physical-layer.md) — ラック / LAN / UPS / 複合機
+- [M365 ポリシー定義](./archive/support-docs/m365-policy-examples/) — Intune / 条件付きアクセス / Defender JSON
+- [Backup / Restore Runbook](./archive/support-docs/backup-restore-runbook.md) — RTO / RPO / DR ドリル計画
+- [Failover Runbook](./archive/support-docs/failover-runbook.md) — AD / ファイル / DB / VIP / DNS の副系切替手順
+- [ネットワーク切り分け証跡](./archive/support-docs/network-triage-evidence.md) — L2-L7 を機械的に当てるコマンドと出力例

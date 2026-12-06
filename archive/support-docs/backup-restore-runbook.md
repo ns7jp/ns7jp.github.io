@@ -233,7 +233,7 @@ sudo cp /tmp/restore/index.html /var/www/index.html
 
 ### 3.5 リストア手順（全損失）
 
-1. 新規ホストを Ansible playbook で初期化（[ansible/playbook.yml](../ansible/playbook.yml)）
+1. 新規ホストを Ansible playbook で初期化（[ansible/playbook.yml](../../ansible/playbook.yml)）
 2. S3 からの最新を取得
    ```bash
    rclone copy s3:backup-coldline/app01/ /mnt/restore/
@@ -356,8 +356,8 @@ sudo cp /tmp/restore/index.html /var/www/index.html
 
 ## 関連リンク
 
-- [Linux Lab](../linux-lab.html) — rsync + systemd timer の解説
-- [Ansible Playbook](../ansible/) — 新規ホストのベースライン
-- [Monitoring Stack](../monitoring-stack/) — バックアップ成否を Prometheus で観測
+- [Linux Lab](../../linux-lab.html) — rsync + systemd timer の解説
+- [Ansible Playbook](../../ansible/) — 新規ホストのベースライン
+- [Monitoring Stack](../../monitoring-stack/) — バックアップ成否を Prometheus で観測
 - [Postmortem 例](./postmortem-example.md) — 共有フォルダ I/O 飽和の事後分析
 - [重大インシデント対応プレイブック](./incident-response-playbook.md)

@@ -22,7 +22,7 @@
 | 3. 確認 | 学習ページの期待値と、自分のHTTP応答を比べる | 認証なしの401も想定した結果だと説明できる |
 | 4. 説明 | [4行の記録と1分説明](https://ns7jp.github.io/learning-path.html#explain)を自分の結果で埋める | 目的・操作・根拠・未実施を言える |
 
-文字での操作が初めてなら、[環境準備](../learning-docs/environment-setup.md)と[最初の30分](../learning-docs/first-30-minutes.md)を先に行います。2サービスの実習ができたら、[8段階の構築演習](https://ns7jp.github.io/learning-path.html#route)でOS設定、自動化、監視、復旧へ進みます。読むこと・教材の検査成功・本人の習得は、それぞれ別に確認します。
+文字での操作が初めてなら、[環境準備](../archive/learning-docs/environment-setup.md)と[最初の30分](../archive/learning-docs/first-30-minutes.md)を先に行います。2サービスの実習ができたら、[8段階の構築演習](https://ns7jp.github.io/learning-path.html#route)でOS設定、自動化、監視、復旧へ進みます。読むこと・教材の検査成功・本人の習得は、それぞれ別に確認します。
 
 ## 実施状況
 
@@ -317,7 +317,7 @@ ns7jp.github.io/
 | --- | -------- | ---------- | ---------- | ------ | ------------ |
 | ① | Linux Server Build & Operations | Ubuntu / Ansible / Docker / Prometheus / Loki / Alloy | 主成果 | 要件から引き渡しまでの番号付き成果物12件（00〜11）と、2026年8月22日の通し試験（Full-stack E2E）23項目中23項目合格 | [ns7jp/server](https://github.com/ns7jp/server) |
 | ② | サーバー監視ダッシュボード | Python / Flask / psutil / Chart.js | 主成果 | PCやサーバーの状態をブラウザで可視化する監視ツール | [ns7jp/server](https://github.com/ns7jp/server) |
-| ③ | Support Toolkit | Markdown / PowerShell / bash | ヘルプデスクの学習資料 | 15ガイド+README、10確認スクリプト、M365サンプル、架空ケース | [support-docs](../support-docs/) / [support-scripts](../support-scripts/) |
+| ③ | Support Toolkit | Markdown / PowerShell / bash | ヘルプデスクの学習資料 | 15ガイド+README、10確認スクリプト、M365サンプル、架空ケース | [support-docs](../archive/support-docs/) / [support-scripts](../support-scripts/) |
 | ④ | 定型文管理アプリ | Python / Flet | 補助スキル | よく使う文章を保存し、ワンクリックでコピーするデスクトップアプリ | [ns7jp/works](https://github.com/ns7jp/works) |
 | ⑤ | 付箋アプリ | Python / Tkinter | 補助スキル | 複数の付箋を作成・保存・復元できるデスクトップアプリ | [ns7jp/works](https://github.com/ns7jp/works) |
 | ⑥ | SNSアプリ「Pulse」 | PHP / SQLite / JavaScript | 学習作品 | 感情ムードを選んで投稿するSNS | [公開コード](https://github.com/ns7jp/works/blob/pulse/index.php) ／ [保存済み画面](../image/pulse.png)（ライブ動作は未確認） |

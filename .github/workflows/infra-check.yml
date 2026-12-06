@@ -10,7 +10,8 @@ on:
       - 'support-scripts/linux-triage.sh'
       - 'scripts/capture-lab-evidence.sh'
       - 'learning-docs/**'
-      - 'support-docs/m365-policy-examples/**'
+      - 'archive/learning-docs/**'
+      - 'archive/support-docs/m365-policy-examples/**'
       - '.github/workflows/infra-check.yml'
   pull_request:
     paths:
@@ -21,7 +22,8 @@ on:
       - 'support-scripts/linux-triage.sh'
       - 'scripts/capture-lab-evidence.sh'
       - 'learning-docs/**'
-      - 'support-docs/m365-policy-examples/**'
+      - 'archive/learning-docs/**'
+      - 'archive/support-docs/m365-policy-examples/**'
       - '.github/workflows/infra-check.yml'
 
 jobs:
@@ -247,7 +249,7 @@ jobs:
       - name: Validate JSON syntax for all policy files
         run: |
           set -e
-          dir=support-docs/m365-policy-examples
+          dir=archive/support-docs/m365-policy-examples
           if [ ! -d "$dir" ]; then
             echo "Policy directory not found: $dir"
             exit 1
@@ -265,7 +267,7 @@ jobs:
       - name: Verify required keys (displayName or name)
         run: |
           set -e
-          dir=support-docs/m365-policy-examples
+          dir=archive/support-docs/m365-policy-examples
           for f in $(find "$dir" -name "*.json"); do
             has_name=$(jq -e '.displayName // .name | strings | length > 0' "$f" || echo "false")
             if [ "$has_name" != "true" ]; then

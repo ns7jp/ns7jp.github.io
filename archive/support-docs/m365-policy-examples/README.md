@@ -99,16 +99,16 @@ Connect-MgGraph -Scopes @(
 
 ## 5. ポートフォリオでの位置づけ
 
-- [Infra Operation Lab](../../infra-lab.html) の M365 / AD 想定運用の**コードレベルの根拠**
+- [Infra Operation Lab](../../../infra-lab.html) の M365 / AD 想定運用の**コードレベルの根拠**
 - [AD / M365 変更作業ケース](../ad-m365-change-case.md) の変更フローと、ここのポリシー JSON が **「型 ↔ 具体物」**の関係
-- [Production Readiness](../../production-readiness.md) で挙げた「条件付きアクセス / Intune / Defender」を、文章でなく**実物の JSON** で示す
+- [Production Readiness](../../../production-readiness.md) で挙げた「条件付きアクセス / Intune / Defender」を、文章でなく**実物の JSON** で示す
 
 ---
 
 ## 関連リンク
 
-- [Infra Operation Lab](../../infra-lab.html) — Windows / M365 / AD 想定の運用設計
+- [Infra Operation Lab](../../../infra-lab.html) — Windows / M365 / AD 想定の運用設計
 - [AD / M365 変更作業ケース](../ad-m365-change-case.md) — 部署異動を例にした変更フロー
 - [チケット分類](../ticket-taxonomy.md) — 変更 (Change) の受付テンプレ
-- [Production Readiness](../../production-readiness.md) — 本番化で足す観点
+- [Production Readiness](../../../production-readiness.md) — 本番化で足す観点
 - Microsoft Learn: [Intune Configuration profiles](https://learn.microsoft.com/intune/configuration/) / [Conditional Access](https://learn.microsoft.com/entra/identity/conditional-access/)

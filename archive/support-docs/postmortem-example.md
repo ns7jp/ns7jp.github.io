@@ -130,7 +130,7 @@
 - [重大インシデント対応プレイブック](./incident-response-playbook.md) — 今回 P2 で運用した型
 - [マルウェア感染疑い対応フロー](./malware-suspected-response.md) — エスカレーション境界
 - [バックアップ/リストア Runbook](./backup-restore-runbook.md) — 今回 PST 退避先の運用
-- [Monitoring Stack](../monitoring-stack/) — 恒久対応で追加した Prometheus 構成
+- [Monitoring Stack](../../monitoring-stack/) — 恒久対応で追加した Prometheus 構成
 
 ---
 

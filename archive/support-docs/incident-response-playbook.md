@@ -185,7 +185,7 @@ P3〜P4 → 通常チケットフロー
 
 ### Action Items の例
 
-- 監視追加: ディスク使用率 90% で警告アラートを設定（[Monitoring Stack](../monitoring-stack/) で `HostLowDisk` 相当）
+- 監視追加: ディスク使用率 90% で警告アラートを設定（[Monitoring Stack](../../monitoring-stack/) で `HostLowDisk` 相当）
 - 手順整備: GPO 変更時のレビュアー必須化
 - 訓練: 半期に一度、模擬インシデント訓練を実施
 - ドキュメント: 障害対応事例集にケース追加、必要なら新規 Postmortem を作成
@@ -241,7 +241,7 @@ P3〜P4 → 通常チケットフロー
 - [障害対応事例集](./troubleshooting-case-studies.md) — 単独事案の対応ケース
 - [マルウェア感染疑い対応フロー](./malware-suspected-response.md) — セキュリティインシデント特化
 - [PC キッティング手順書](./pc-kitting-guide.md)
-- [`New-EndpointDailyReport.ps1`](../support-scripts/New-EndpointDailyReport.ps1) — 日次サマリーで早期検知
+- [`New-EndpointDailyReport.ps1`](../../support-scripts/New-EndpointDailyReport.ps1) — 日次サマリーで早期検知
 
 ---
 

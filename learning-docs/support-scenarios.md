@@ -99,4 +99,4 @@
 - **対応**：接続確認の結果を添付し、機器再起動または上位担当へ相談・引き継ぎ。
 - **動作確認の記録**：IP / DNS / ゲートウェイ、疎通CSV、本人のみか周辺も同じかを添付。
 
-関連資料：[PCキッティングなどの手順書](../support-docs/README.md) ／ [学習用スクリプト](../support-scripts/README.md)
+関連資料：[PCキッティングなどの手順書](../archive/support-docs/README.md) ／ [学習用スクリプト](../support-scripts/README.md)

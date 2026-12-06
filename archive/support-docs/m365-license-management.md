@@ -223,7 +223,7 @@ Get-MgUser -All -Filter "accountEnabled eq false" -Property AssignedLicenses, Di
 
 ## 🔗 関連リソース
 
-- [`Get-M365LicenseInventory.ps1`](../support-scripts/Get-M365LicenseInventory.ps1) — 棚卸し PowerShell
+- [`Get-M365LicenseInventory.ps1`](../../support-scripts/Get-M365LicenseInventory.ps1) — 棚卸し PowerShell
 - [退職者アカウント停止手順書](./account-offboarding-guide.md) — 退職時の連動処理
 - [PC キッティング手順書](./pc-kitting-guide.md) — 入社時の連動処理
 - [Microsoft 365 管理センター](https://admin.microsoft.com/)（リンク先 Microsoft）

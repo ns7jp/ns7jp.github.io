@@ -126,7 +126,7 @@ function Get-ResourceStatus {
 
 **対応：**架空のWindows 11、Microsoft 365、Active Directory環境に統一し、確認ツールも読み取り中心の安全な内容にしました。注意事項はREADMEにも記載しています。
 
-関連リンク：[手順書](https://github.com/ns7jp/ns7jp.github.io/tree/main/support-docs) ／ [確認ツール](https://github.com/ns7jp/ns7jp.github.io/tree/main/support-scripts) ／ [出力例](https://github.com/ns7jp/ns7jp.github.io/tree/main/support-scripts/samples)
+関連リンク：[手順書](https://github.com/ns7jp/ns7jp.github.io/tree/main/archive/support-docs) ／ [確認ツール](https://github.com/ns7jp/ns7jp.github.io/tree/main/support-scripts) ／ [出力例](https://github.com/ns7jp/ns7jp.github.io/tree/main/support-scripts/samples)
 
 <a id="work-monitor"></a>
 

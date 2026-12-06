@@ -4,12 +4,12 @@ on:
   push:
     paths:
       - 'support-scripts/**'
-      - 'support-docs/m365-policy-examples/**.ps1'
+      - 'archive/support-docs/m365-policy-examples/**.ps1'
       - '.github/workflows/pwsh-tests.yml'
   pull_request:
     paths:
       - 'support-scripts/**'
-      - 'support-docs/m365-policy-examples/**.ps1'
+      - 'archive/support-docs/m365-policy-examples/**.ps1'
       - '.github/workflows/pwsh-tests.yml'
 
 jobs:
@@ -63,7 +63,7 @@ jobs:
       - name: Run analyzer on support-scripts/ and m365-policy-examples/
         shell: pwsh
         run: |
-          $paths = @('support-scripts', 'support-docs/m365-policy-examples')
+          $paths = @('support-scripts', 'archive/support-docs/m365-policy-examples')
           $results = foreach ($p in $paths) {
             if (Test-Path $p) {
               Invoke-ScriptAnalyzer -Path $p -Recurse -Severity Error,Warning

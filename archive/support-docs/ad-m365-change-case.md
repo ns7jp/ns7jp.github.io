@@ -169,5 +169,5 @@ M365ライセンス変更:
 - [退職者アカウント停止手順書](./account-offboarding-guide.md)
 - [共有フォルダ・アクセス権限管理手順書](./shared-folder-access-management.md)
 - [Microsoft 365 ライセンス管理手順書](./m365-license-management.md)
-- [Infra Lab](../infra-lab.html)
-- [support-scripts](../support-scripts/)
+- [Infra Lab](../../infra-lab.html)
+- [support-scripts](../../support-scripts/)

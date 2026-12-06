@@ -86,7 +86,7 @@ Lab 内サービスを題材に、**SLI 定義 → SLO 値 → Error Budget 計�
 
 #### 15. [オフィス IT / 物理層](./office-it-physical-layer.md)
 
-[VLAN 論理構成図](../infra-lab.html) の対となる**物理層**ドキュメント。ラック搭載 / LAN 配線 / UPS A/B 系統 / 無線AP / 複合機 / 物理セキュリティの棚卸テンプレと切り分け順。
+[VLAN 論理構成図](../../infra-lab.html) の対となる**物理層**ドキュメント。ラック搭載 / LAN 配線 / UPS A/B 系統 / 無線AP / 複合機 / 物理セキュリティの棚卸テンプレと切り分け順。
 
 ---
 
@@ -100,7 +100,7 @@ Intune Compliance Policy / Configuration Profile、Conditional Access、Defender
 
 ### 🧰 関連: PowerShell + bash の学習用サンプルスクリプト
 
-#### → [support-scripts/](../support-scripts/)
+#### → [support-scripts/](../../support-scripts/)
 
 ドキュメントから参照される実行可能スクリプト集。端末一次確認、セキュリティ監査、AD/M365 棚卸し、**Linux 一次切り分け（bash）**、**Pester ユニットテスト** まで収録し、JSON / CSV / HTML のサンプル出力も確認できます。
 
@@ -134,11 +134,11 @@ Intune Compliance Policy / Configuration Profile、Conditional Access、Defender
 - 🪟 [Infra Lab (Windows / M365 / AD)](https://ns7jp.github.io/infra-lab.html) — VLAN 論理構成図、監視・証跡マトリクス
 - ☁️ [Cloud Lab](https://ns7jp.github.io/cloud-lab.html) — AWS VPC / Security Group / Terraform validate
 - 🐧 [Linux Lab](https://ns7jp.github.io/linux-lab.html) — systemd / journalctl / SSH / rsync の一次運用
-- 📊 [Monitoring Stack](../monitoring-stack/) — Prometheus + Grafana + node_exporter (docker-compose)
-- ⚙️ [Ansible Playbook](../ansible/) — Linux ベースライン冪等化
-- ✅ [Infra Evidence](../infra-evidence/) — 実行証跡サンプルとCI検証観点
-- 🛡 [Production Readiness](../production-readiness.md) — 本番化で足す運用観点
-- 🧰 [support-scripts/](../support-scripts/) — PowerShell + bash の確認・監査・棚卸しスクリプト
+- 📊 [Monitoring Stack](../../monitoring-stack/) — Prometheus + Grafana + node_exporter (docker-compose)
+- ⚙️ [Ansible Playbook](../../ansible/) — Linux ベースライン冪等化
+- ✅ [Infra Evidence](../../infra-evidence/) — 実行証跡サンプルとCI検証観点
+- 🛡 [Production Readiness](../../production-readiness.md) — 本番化で足す運用観点
+- 🧰 [support-scripts/](../../support-scripts/) — PowerShell + bash の確認・監査・棚卸しスクリプト
 - 📂 [作品リポジトリ一覧](https://github.com/ns7jp)
 
 ---

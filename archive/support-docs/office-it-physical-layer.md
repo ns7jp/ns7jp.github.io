@@ -2,7 +2,7 @@
 
 社内SE / 情シス補助の現場では「論理ネットワーク」と同じくらい「**物理層**」が問われます。配線図、ラック搭載順、UPS の系統、無線AP の配置、複合機の故障対応など、現地での目視・テスター・予備機材で動く領域です。
 
-このドキュメントは、[Infra Operation Lab](../infra-lab.html) の VLAN 論理構成図に対応する**物理レイヤ**を、棚卸テンプレ・配線図・UPS 設計・トラブル切り分け順で整理したものです。
+このドキュメントは、[Infra Operation Lab](../../infra-lab.html) の VLAN 論理構成図に対応する**物理レイヤ**を、棚卸テンプレ・配線図・UPS 設計・トラブル切り分け順で整理したものです。
 
 > 公開ポートフォリオ用の架空フロア（中規模オフィス想定）の例です。実環境では建屋図面・分電盤系統・LAN 図と整合を取って読み替えてください。
 
@@ -10,9 +10,9 @@
 
 ## 1. 物理層 ざっくり構成図
 
-![想定オフィスの物理層構成。サーバールームのラック、フロアの島ごとフロアスイッチ、無線AP、UPS 系統、複合機 / 入退室管理 / 監視カメラを 1 枚で整理した図。](../image/office-physical.svg)
+![想定オフィスの物理層構成。サーバールームのラック、フロアの島ごとフロアスイッチ、無線AP、UPS 系統、複合機 / 入退室管理 / 監視カメラを 1 枚で整理した図。](../../image/office-physical.svg)
 
-論理側の [VLAN 構成図](../image/network-vlan.svg) と並べて、「**論理 ↔ 物理**」を 1 ペアで見せる構成です。
+論理側の [VLAN 構成図](../../image/network-vlan.svg) と並べて、「**論理 ↔ 物理**」を 1 ペアで見せる構成です。
 
 ---
 
@@ -213,7 +213,7 @@ UPS のバッテリ持続時間は機器負荷と気温で大きく変わりま�
 
 ## 9. ポートフォリオでの位置づけ
 
-- [Infra Operation Lab](../infra-lab.html) の **VLAN 論理図** と、本ドキュメントの**物理層**が 1 ペアで「論理 ↔ 物理」を見せる構成です
+- [Infra Operation Lab](../../infra-lab.html) の **VLAN 論理図** と、本ドキュメントの**物理層**が 1 ペアで「論理 ↔ 物理」を見せる構成です
 - [PC キッティング手順書](./pc-kitting-guide.md) と組み合わせると、端末から壁口、スイッチ、サーバー、UPS まで一気通貫で説明できます
 - [障害対応事例集](./troubleshooting-case-studies.md) のネットワーク不通ケースは、ここの**物理切り分け順**が一次対応です
 
@@ -221,8 +221,8 @@ UPS のバッテリ持続時間は機器負荷と気温で大きく変わりま�
 
 ## 関連リンク
 
-- [Infra Operation Lab](../infra-lab.html) — VLAN 論理構成図
+- [Infra Operation Lab](../../infra-lab.html) — VLAN 論理構成図
 - [PC キッティング手順書](./pc-kitting-guide.md) — 端末側の標準作業
 - [障害対応事例集](./troubleshooting-case-studies.md) — 現象別の切り分けケース
 - [Backup / Restore Runbook](./backup-restore-runbook.md) — fs01 / bk01 の運用
-- [Production Readiness](../production-readiness.md) — 本番化で足す監査ログ・物理セキュリティ
+- [Production Readiness](../../production-readiness.md) — 本番化で足す監査ログ・物理セキュリティ

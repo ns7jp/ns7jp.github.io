@@ -389,7 +389,7 @@ $ curl -v https://example.com 2>&1 | head -25
 | `ss -tnp` | `Get-NetTCPConnection \| ?{$_.State -eq 'Established'}` |
 | `openssl s_client` | `Invoke-WebRequest -Uri https://...` + `$_.ServicePoint.Certificate` |
 
-> ポートフォリオ内の [`support-scripts/Test-NetworkTriage.ps1`](../support-scripts/Test-NetworkTriage.ps1) は、これらを 1 本で叩いて結果を CSV に落とす Windows 一次切り分けスクリプトです。
+> ポートフォリオ内の [`support-scripts/Test-NetworkTriage.ps1`](../../support-scripts/Test-NetworkTriage.ps1) は、これらを 1 本で叩いて結果を CSV に落とす Windows 一次切り分けスクリプトです。
 
 ---
 
@@ -416,16 +416,16 @@ curl -v https://example.com > "$DIR/07-curl-v.txt" 2>&1
 tar czf "${DIR}.tar.gz" -C ~/triage "$TS"
 ```
 
-公開リポジトリではこの「フォルダ単位の証跡」は載せていません。代わりに [`infra-evidence/network-triage.sample.txt`](../infra-evidence/network-triage.sample.txt) で、上記の `01-link.txt` 〜 `07-curl-v.txt` 相当のサンプル出力を 1 ファイルに整理しています。
+公開リポジトリではこの「フォルダ単位の証跡」は載せていません。代わりに [`infra-evidence/network-triage.sample.txt`](../../infra-evidence/network-triage.sample.txt) で、上記の `01-link.txt` 〜 `07-curl-v.txt` 相当のサンプル出力を 1 ファイルに整理しています。
 
 ---
 
 ## 関連
 
-- [Linux Operation Lab](../linux-lab.html) — systemd / journalctl / SSH / rsync の運用設計
-- [Infra Operation Lab](../infra-lab.html) — Windows / M365 / AD 想定の運用設計
-- [`support-scripts/Test-NetworkTriage.ps1`](../support-scripts/Test-NetworkTriage.ps1) — Windows 一次切り分け
-- [`support-scripts/linux-triage.sh`](../support-scripts/linux-triage.sh) — Linux 一次切り分け
-- [Infra Evidence](../infra-evidence/) — 実行サンプル出力
+- [Linux Operation Lab](../../linux-lab.html) — systemd / journalctl / SSH / rsync の運用設計
+- [Infra Operation Lab](../../infra-lab.html) — Windows / M365 / AD 想定の運用設計
+- [`support-scripts/Test-NetworkTriage.ps1`](../../support-scripts/Test-NetworkTriage.ps1) — Windows 一次切り分け
+- [`support-scripts/linux-triage.sh`](../../support-scripts/linux-triage.sh) — Linux 一次切り分け
+- [Infra Evidence](../../infra-evidence/) — 実行サンプル出力
 - [障害対応事例集](./troubleshooting-case-studies.md) — 10 ケースの切り分け事例
 - [SLO / Error Budget](./slo-error-budget.md) — `blackbox_exporter` での外形監視

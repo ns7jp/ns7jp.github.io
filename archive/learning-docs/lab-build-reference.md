@@ -112,10 +112,10 @@ Internet --> M365
 
 | 対象 | 確認観点 | 使用スクリプト・確認記録 | 最初の対応 / 引き継ぎ基準 |
 | --- | --- | --- | --- |
-| 端末ヘルス | OS、空き容量、更新、Defender、Firewall、BitLocker | [Collect-PcInventory.ps1](../support-scripts/Collect-PcInventory.ps1)<br>[Test-SecurityBaseline.ps1](../support-scripts/Test-SecurityBaseline.ps1) | 警告項目をチケットへ添付し、設定変更が必要な場合は管理者へ引き継ぐ。 |
-| ネットワーク | 本人のみか全体か、IP、DNS、ゲートウェイ、外部到達性 | [Test-NetworkTriage.ps1](../support-scripts/Test-NetworkTriage.ps1)<br>[network-triage.sample.csv](../support-scripts/samples/network-triage.sample.csv) | 複数端末で不可ならネットワーク機器・回線側として上位担当へ連携する。 |
-| 性能・ログ | CPU、メモリ、ディスク、直近エラー、発生時刻 | [Test-DiskCapacity.ps1](../support-scripts/Test-DiskCapacity.ps1)<br>[Get-RecentSupportEvents.ps1](../support-scripts/Get-RecentSupportEvents.ps1) | ディスク90%以上、同一エラー反復、業務停止がある場合は影響範囲を添えて引き継ぐ。 |
-| AD / M365 | 休眠アカウント、所属グループ、ライセンス割当、利用率 | [Get-StaleUserAccounts.ps1](../support-scripts/Get-StaleUserAccounts.ps1)<br>[Get-M365LicenseInventory.ps1](../support-scripts/Get-M365LicenseInventory.ps1) | 権限変更・停止・ライセンス回収は申請情報と承認の有無を確認してから実施担当へ渡す。 |
+| 端末ヘルス | OS、空き容量、更新、Defender、Firewall、BitLocker | [Collect-PcInventory.ps1](../../support-scripts/Collect-PcInventory.ps1)<br>[Test-SecurityBaseline.ps1](../../support-scripts/Test-SecurityBaseline.ps1) | 警告項目をチケットへ添付し、設定変更が必要な場合は管理者へ引き継ぐ。 |
+| ネットワーク | 本人のみか全体か、IP、DNS、ゲートウェイ、外部到達性 | [Test-NetworkTriage.ps1](../../support-scripts/Test-NetworkTriage.ps1)<br>[network-triage.sample.csv](../../support-scripts/samples/network-triage.sample.csv) | 複数端末で不可ならネットワーク機器・回線側として上位担当へ連携する。 |
+| 性能・ログ | CPU、メモリ、ディスク、直近エラー、発生時刻 | [Test-DiskCapacity.ps1](../../support-scripts/Test-DiskCapacity.ps1)<br>[Get-RecentSupportEvents.ps1](../../support-scripts/Get-RecentSupportEvents.ps1) | ディスク90%以上、同一エラー反復、業務停止がある場合は影響範囲を添えて引き継ぐ。 |
+| AD / M365 | 休眠アカウント、所属グループ、ライセンス割当、利用率 | [Get-StaleUserAccounts.ps1](../../support-scripts/Get-StaleUserAccounts.ps1)<br>[Get-M365LicenseInventory.ps1](../../support-scripts/Get-M365LicenseInventory.ps1) | 権限変更・停止・ライセンス回収は申請情報と承認の有無を確認してから実施担当へ渡す。 |
 
 ## 問い合わせ対応の流れ
 
@@ -143,8 +143,8 @@ Internet --> M365
 
 実行後に何が残るかを確認しやすいよう、架空端末・架空ユーザーのサンプル出力を用意しています。
 
-- [JSONを見る](../support-scripts/samples/pc-inventory.sample.json)
-- [CSVを見る](../support-scripts/samples/network-triage.sample.csv)
+- [JSONを見る](../../support-scripts/samples/pc-inventory.sample.json)
+- [CSVを見る](../../support-scripts/samples/network-triage.sample.csv)
 - [HTMLレポートを見る](https://ns7jp.github.io/support-scripts/samples/endpoint-daily-report.sample.html)
 
 ### 関連する学習内容
@@ -155,17 +155,17 @@ Internet --> M365
 
 - [Linux Lab](https://ns7jp.github.io/linux-lab.html)
 - [Cloud Lab](https://ns7jp.github.io/cloud-lab.html)
-- [Monitoring Stack（初期作品・アーカイブ）](../monitoring-stack/)
-- [Ansible Playbook](../ansible/)
+- [Monitoring Stack（初期作品・アーカイブ）](../../monitoring-stack/)
+- [Ansible Playbook](../../ansible/)
 - [CIS自己マッピング](https://github.com/ns7jp/ns7jp.github.io/blob/main/ansible/cis-benchmark-mapping.md)
-- [Infra出力サンプル](../infra-evidence/)
+- [Infra出力サンプル](../../infra-evidence/)
 - [Production Readiness](https://github.com/ns7jp/ns7jp.github.io/blob/main/production-readiness.md)
-- [SLO / Error Budget](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/slo-error-budget.md)
-- [チケット分類 (ITIL)](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/ticket-taxonomy.md)
-- [物理層](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/office-it-physical-layer.md)
+- [SLO / Error Budget](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/slo-error-budget.md)
+- [チケット分類 (ITIL)](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/ticket-taxonomy.md)
+- [物理層](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/office-it-physical-layer.md)
 - [M365 ポリシー JSON](../support-docs/m365-policy-examples/)
-- [AD/M365 変更ケース](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/ad-m365-change-case.md)
-- [架空Postmortemサンプル](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/postmortem-example.md)
-- [Backup / DR計画](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/backup-restore-runbook.md)
-- [Failover Runbook](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/failover-runbook.md)
-- [Network切り分け想定例](https://github.com/ns7jp/ns7jp.github.io/blob/main/support-docs/network-triage-evidence.md)
+- [AD/M365 変更ケース](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/ad-m365-change-case.md)
+- [架空Postmortemサンプル](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/postmortem-example.md)
+- [Backup / DR計画](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/backup-restore-runbook.md)
+- [Failover Runbook](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/failover-runbook.md)
+- [Network切り分け想定例](https://github.com/ns7jp/ns7jp.github.io/blob/main/archive/support-docs/network-triage-evidence.md)

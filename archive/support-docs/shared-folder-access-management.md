@@ -211,7 +211,7 @@ foreach ($p in $paths) {
 - [退職者アカウント停止手順書](./account-offboarding-guide.md)
 - [Microsoft 365 ライセンス管理手順書](./m365-license-management.md)
 - [障害対応事例集 > 共有フォルダにアクセスできない](./troubleshooting-case-studies.md#8-共有フォルダにアクセスできない)
-- [`Get-StaleUserAccounts.ps1`](../support-scripts/Get-StaleUserAccounts.ps1)
+- [`Get-StaleUserAccounts.ps1`](../../support-scripts/Get-StaleUserAccounts.ps1)
 
 ---
 

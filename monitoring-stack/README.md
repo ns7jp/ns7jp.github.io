@@ -141,7 +141,7 @@ Grafana > Explore で Loki を選び、以下のクエリで現場と同じ調�
 ## 観測性 (Observability) と SLO
 
 - このスタックが**観測性の二本柱 (Metrics + Logs)** を提供
-- [SLO / Error Budget](../support-docs/slo-error-budget.md) で、観測したデータから**運用品質を数値化**
+- [SLO / Error Budget](../archive/support-docs/slo-error-budget.md) で、観測したデータから**運用品質を数値化**
 - 本番化差分は [Production Readiness](../production-readiness.md) を参照
 
 ---
@@ -165,5 +165,5 @@ Grafana > Explore で Loki を選び、以下のクエリで現場と同じ調�
 ## 検証証跡 / 本番化差分
 
 - [Infra Evidence](../infra-evidence/) — `docker compose config` / `promtool` の検証コマンドとサンプル出力 + [失敗→修正サンプル](../infra-evidence/validation-failure-and-fix.sample.txt)
-- [SLO / Error Budget](../support-docs/slo-error-budget.md) — このスタックで観測したデータを**運用品質の数値**に落とす設計
+- [SLO / Error Budget](../archive/support-docs/slo-error-budget.md) — このスタックで観測したデータを**運用品質の数値**に落とす設計
 - [Production Readiness](../production-readiness.md) — Alertmanager、通知先、SLO、秘密情報、バックアップなど、本番化で足す観点

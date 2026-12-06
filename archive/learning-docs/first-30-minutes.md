@@ -175,4 +175,4 @@ rm: remove 1 argument recursively?
 
 ## 違う結果になったら
 
-うまくいかないときは、次のコマンドを続けて試さないでください。原因が分からないまま操作を重ねると、状態がさらに変わって切り分けが難しくなります。まず、自分が入力した行とエラーメッセージの全文を、そのまま保存します。`Permission denied`（権限がない）、`command not found`（コマンドが見つからない）、`No such file or directory`（そのファイルやディレクトリがない）は[初心者向けエラーFAQ](./beginner-troubleshooting.md)で確認します。完了したら[CUIマニュアル](../cui-manual.html)の段階演習へ進みます。
+うまくいかないときは、次のコマンドを続けて試さないでください。原因が分からないまま操作を重ねると、状態がさらに変わって切り分けが難しくなります。まず、自分が入力した行とエラーメッセージの全文を、そのまま保存します。`Permission denied`（権限がない）、`command not found`（コマンドが見つからない）、`No such file or directory`（そのファイルやディレクトリがない）は[初心者向けエラーFAQ](./beginner-troubleshooting.md)で確認します。完了したら[CUIマニュアル](../../cui-manual.html)の段階演習へ進みます。

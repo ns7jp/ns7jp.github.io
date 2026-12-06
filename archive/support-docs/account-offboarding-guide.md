@@ -137,7 +137,7 @@ Disable-ADAccount -Identity yamada.taro
   ```powershell
   Set-MgUserLicense -UserId yamada.taro@corp.com -RemoveLicenses @("...") -AddLicenses @()
   ```
-- [ ] 解除した SKU 数を `Get-M365LicenseInventory.ps1` で再確認（[scripts/](../support-scripts/Get-M365LicenseInventory.ps1)）
+- [ ] 解除した SKU 数を `Get-M365LicenseInventory.ps1` で再確認（[scripts/](../../support-scripts/Get-M365LicenseInventory.ps1)）
 - [ ] 物理デバイスの返却完了を資産管理台帳に記録
 - [ ] OneDrive 上のファイルは後任者へ **完全移管済み** であることを確認
 
@@ -184,8 +184,8 @@ Get-MgUser -Filter "accountEnabled eq false" -Property AssignedLicenses, Display
 
 ## 🔗 関連リソース
 
-- [`Get-StaleUserAccounts.ps1`](../support-scripts/Get-StaleUserAccounts.ps1) — 棚卸し用 PowerShell
-- [`Get-M365LicenseInventory.ps1`](../support-scripts/Get-M365LicenseInventory.ps1) — ライセンス棚卸し
+- [`Get-StaleUserAccounts.ps1`](../../support-scripts/Get-StaleUserAccounts.ps1) — 棚卸し用 PowerShell
+- [`Get-M365LicenseInventory.ps1`](../../support-scripts/Get-M365LicenseInventory.ps1) — ライセンス棚卸し
 - [PC キッティング手順書](./pc-kitting-guide.md) — 入社時手順（対になる）
 - [障害対応事例集](./troubleshooting-case-studies.md) — パスワードロック・サインイン障害
 

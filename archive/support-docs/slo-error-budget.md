@@ -29,7 +29,7 @@
 | **monitoring-stack（Grafana / Prometheus）** | Latency | `/api/health` を 1 分ごとに叩き、**応答が 1.0 秒以内に返った割合** |
 | **backup ジョブ（fs01 + app01）** | Freshness | `backup_last_success_timestamp` が**過去 26 時間以内**である割合（日次 02:00 / 03:00 + 余裕 2h） |
 
-外形監視は Prometheus の `blackbox_exporter`、ジョブの鮮度監視は `node_exporter` の textfile collector 経由で `backup_last_success_timestamp` を出力する想定です。Lab では Prometheus + 4 アラートまでで、`blackbox_exporter` 導入は[本番化差分](../production-readiness.md)に含めます。
+外形監視は Prometheus の `blackbox_exporter`、ジョブの鮮度監視は `node_exporter` の textfile collector 経由で `backup_last_success_timestamp` を出力する想定です。Lab では Prometheus + 4 アラートまでで、`blackbox_exporter` 導入は[本番化差分](../../production-readiness.md)に含めます。
 
 ---
 
@@ -126,7 +126,7 @@ groups:
         annotations:
           summary: "fs01 SLO バーンレート 14.4 超過"
           description: "1 時間で月次 Error Budget の 2% を消費。即時切り分けを開始してください。"
-          runbook: "https://ns7jp.github.io/support-docs/incident-response-playbook.md"
+          runbook: "https://ns7jp.github.io/archive/support-docs/incident-response-playbook.md"
 
       # 長期バーンレート（30m / 6h）
       - alert: FileServerSlowBurn
@@ -174,7 +174,7 @@ Grafana の SLO ダッシュボードに置く 4 パネル:
 
 ## 8. ポートフォリオでの位置づけ
 
-- [Monitoring Stack](../monitoring-stack/) の 4 アラート（しきい値ベース）が **L1: 異常検知**
+- [Monitoring Stack](../../monitoring-stack/) の 4 アラート（しきい値ベース）が **L1: 異常検知**
 - このドキュメントの SLO バーンレート設計が **L2: 影響の見える化**
 - [架空Postmortemサンプル](./postmortem-example.md) と [Backup Runbook](./backup-restore-runbook.md) の RTO/RPO が **L3: 失敗からの回復設計**
 
@@ -184,8 +184,8 @@ Grafana の SLO ダッシュボードに置く 4 パネル:
 
 ## 関連リンク
 
-- [Monitoring Stack](../monitoring-stack/) — Prometheus / Grafana / node_exporter の Lab 構成
-- [Production Readiness](../production-readiness.md) — 本番化で足す Alertmanager・通知・SSO
+- [Monitoring Stack](../../monitoring-stack/) — Prometheus / Grafana / node_exporter の Lab 構成
+- [Production Readiness](../../production-readiness.md) — 本番化で足す Alertmanager・通知・SSO
 - [重大インシデント対応プレイブック](./incident-response-playbook.md) — 障害発生時のフロー
 - [Postmortem 例](./postmortem-example.md) — Error Budget 消費の実例（架空）
 - [Backup / Restore Runbook](./backup-restore-runbook.md) — RTO / RPO / DR ドリル計画
