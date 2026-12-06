@@ -1,6 +1,6 @@
 # 島田則幸のポートフォリオサイト
 
-物流現場で新人向けの地図とチェックリストを作った経験を、社内ヘルプデスクの一次対応に生かしたいと考えています。利用者がどこで困るかを知り、将来は障害の原因調査や業務ツールの改善にも携わりたいです。[応募用の自己紹介](https://ns7jp.github.io/resume.html#helpdesk-intro) ／ [運用・自動化・アプリ開発につながる学習例](https://ns7jp.github.io/skills.html#engineering-paths)
+物流現場で新人向けの地図とチェックリストを作った経験を、社内ヘルプデスクの一次対応に生かしたいと考えています。利用者がどこで困るかを知り、将来は障害の原因調査や業務ツールの改善にも携わりたいです。[応募用の自己紹介](https://ns7jp.github.io/resume.html#helpdesk-intro)
 
 [共有フォルダが開けないときの模擬チケット](https://github.com/ns7jp/ns7jp/blob/main/docs/helpdesk-intake.md)では、打ち合わせの期限を聞き、権限担当に引き継ぎ、利用者が資料を開けるまで連絡を続ける流れを紹介しています。
 
@@ -18,17 +18,15 @@
 | 経歴・資格・希望条件（A4印刷対応） | [1ページ履歴書](https://ns7jp.github.io/resume.html)・[自己紹介](https://ns7jp.github.io/me.html) |
 | 作業時の確認・相談・報告の進め方 | [仕事の進め方](https://ns7jp.github.io/work-readiness.html) |
 | 技術ごとの確認範囲・運用・開発への学習例 | [スキル](https://ns7jp.github.io/skills.html)・[作品一覧](https://ns7jp.github.io/works.html) |
-| Linuxサーバー構築・監視・復旧の記録 | [制作概要](https://ns7jp.github.io/project-brief.html)・[動作確認の記録](https://ns7jp.github.io/evidence-demo.html) |
+| Linuxサーバー構築・監視・復旧の記録 | [サーバー構築・監視ラボ `server`](https://github.com/ns7jp/server) |
 
-## 学習用のページ
+## 一覧から外しているページ
 
-[学習ルート](https://ns7jp.github.io/learning-path.html)から、環境準備・最小構成・監視・復旧へ進めます。文字での操作が初めてなら、[環境準備](learning-docs/environment-setup.md)と[最初の30分](learning-docs/first-30-minutes.md)を参照してください。
-
-全ページと教材の案内、ファイル構成、技術の説明は[サイトの詳細資料](docs/site-reference.md)、コードの読み方は[CODE_WALKTHROUGH.md](CODE_WALKTHROUGH.md)にまとめています。
+学習教材（コマンド集・用語集・演習パック・学習ルート）とインフラ実習のページは、応募の判断材料として優先度が低いため、メニュー・トップページ・サイトマップから外し、検索エンジンに表示しない設定にしています。ページ自体は同じURLで残しています。全ページの一覧は[サイトの詳細資料](docs/site-reference.md)にあります。
 
 ## 開発体制について
 
-文書・コード・テストの作成と操作案内に Claude Code / Codex を利用しています。社内研修での実機確認、AI案内を受けた個人VM操作、CI実行の結果を区別して示しています。[支援範囲の詳細](https://github.com/ns7jp/ns7jp/blob/main/docs/resume.md#4-b-ポートフォリオにおける-ai-支援の範囲) ／ [AIなし自力再現の練習シート](learning-docs/solo-practice-guide.md)
+文書・コード・テストの作成と操作案内に Claude Code / Codex を利用しています。社内研修での実機確認、AI案内を受けた個人VM操作、CI実行の結果を区別して示しています。[支援範囲の詳細](https://github.com/ns7jp/ns7jp/blob/main/docs/resume.md#4-b-ポートフォリオにおける-ai-支援の範囲)
 
 ## ローカルで確認する方法
 
