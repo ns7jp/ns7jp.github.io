@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="社内ヘルプデスク志望の島田則幸による一次対応事例集。共有フォルダのアクセス権確認、社内サイトが開けないときの切り分け、利用者への連絡と上位担当への引き継ぎをサイト内で確認できます。">
+    <meta name="author" content="Noriyuki Shimada">
+    <meta name="theme-color" content="#2C3E50">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ns7jp.github.io/helpdesk.html">
+
+    <meta property="og:title" content="ヘルプデスク一次対応の事例 | 島田則幸のポートフォリオ">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://ns7jp.github.io/helpdesk.html">
+    <meta property="og:image" content="https://ns7jp.github.io/image/me.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="716">
+    <meta property="og:image:alt" content="青とオレンジの光の筋が中央に集まる、ポートフォリオのイメージ画像">
+    <meta property="og:site_name" content="島田則幸のポートフォリオ">
+    <meta property="og:description" content="共有フォルダが開けない、社内サイトが開かないといった定番の問い合わせに対し、聞き取り・切り分け・途中連絡・引き継ぎの流れをまとめています。">
+    <meta property="og:locale" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ヘルプデスク一次対応の事例 | 島田則幸のポートフォリオ">
+    <meta name="twitter:description" content="共有フォルダのアクセス権や社内サイト表示不良など、一次対応と引き継ぎの進め方をサイト内で確認できます。">
+    <meta name="twitter:image" content="https://ns7jp.github.io/image/me.jpg">
+    <meta name="twitter:image:alt" content="青とオレンジの光の筋が中央に集まる、ポートフォリオのイメージ画像">
+
+    <title>ヘルプデスク一次対応の事例 | 島田則幸のポートフォリオ</title>
+
+    <script src="js/main.js?v=20261206-1" defer></script>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css?v=20261113-1">
+    <link rel="stylesheet" href="css/work-readiness.css?v=20260826-1">
+    <link rel="stylesheet" href="css/helpdesk.css?v=20261206-1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "社内ヘルプデスク一次対応の事例と切り分けの進め方",
+          "description": "共有フォルダのアクセス権、社内サイトの名前解決と応答確認、利用者への連絡と上位担当への引き継ぎをまとめた事例ページ",
+          "dateModified": "2026-12-06",
+          "author": { "@type": "Person", "name": "島田則幸", "url": "https://ns7jp.github.io/" },
+          "url": "https://ns7jp.github.io/helpdesk.html",
+          "inLanguage": "ja"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Top", "item": "https://ns7jp.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "ヘルプデスク", "item": "https://ns7jp.github.io/helpdesk.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
+
+    <button type="button" class="res-menu" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く"><svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="menu-icon-open" d="M4 6H20M4 12H20M4 18H20"></path><path class="menu-icon-close" d="M6 6L18 18M6 18L18 6"></path></svg></button>
+
+    <header>
+        <p class="logo">
+            <a href="index.html">
+                <span class="logo-main">島田則幸のポートフォリオ</span>
+                <span class="logo-sub">Noriyuki Shimada's Portfolio</span>
+            </a>
+        </p>
+        <nav id="site-nav">
+            <ul>
+                <li class="active"><a href="helpdesk.html" aria-current="page"><i class="fa-solid fa-headset" aria-hidden="true"></i><span>ヘルプデスク</span></a></li>
+                <li><a href="works.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>作品</span></a></li>
+                <li><a href="skills.html"><i class="fa-solid fa-desktop" aria-hidden="true"></i><span>スキル</span></a></li>
+                <li><a href="resume.html"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><span>履歴書</span></a></li>
+                <li><a href="me.html"><i class="fa-solid fa-user" aria-hidden="true"></i><span>自己紹介</span></a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-file-signature" aria-hidden="true"></i><span>連絡先</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="page-hero hd-hero" style="background-image: url('image/skills.jpg');">
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <h1 class="page-title">
+                    <span class="title-en">IT Support &amp; Helpdesk</span>
+                    <span class="title-jp">社内ヘルプデスク 一次対応の事例</span>
+                </h1>
+            </div>
+        </section>
+
+        <div class="page-content hd-content">
+            <div class="container">
+                <nav class="lab-subnav" aria-label="ヘルプデスク関連ページの案内">
+                    <a href="helpdesk.html" class="active" aria-current="page"><i class="fa-solid fa-headset" aria-hidden="true"></i> 一次対応の事例</a>
+                    <a href="helpdesk-tool.html"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> 受付・引き継ぎツール（動作デモ）</a>
+                    <a href="work-readiness.html"><i class="fa-solid fa-people-group" aria-hidden="true"></i> 仕事の進め方</a>
+                    <a href="infra-lab.html"><i class="fa-solid fa-server" aria-hidden="true"></i> サーバー構築の学習</a>
+                </nav>
+
+                <section class="hd-lead-card" aria-labelledby="hd-lead-title">
+                    <span class="case-label">サイト内で完結して確認できる代表3事例</span>
+                    <h2 id="hd-lead-title">困っている人の「いつまでに・何が必要か」を先に聞き、解決まで寄り添う</h2>
+                    <p>前職の物流現場では、新人の方が商品を探せず立ち止まる場面を減らすため、品番入りの倉庫地図とチェックリストを作成しました。ITサポートでも同じように、専門用語で相手を迷わせず、<strong>業務の期限・影響範囲・画面の事実</strong>を整理して次の担当につなぐ一次対応を目指しています。</p>
+                    <div class="hd-badges">
+                        <span class="hd-badge hd-badge--verified"><i class="fa-solid fa-check" aria-hidden="true"></i> 企業研修での実機確認あり</span>
+                        <span class="hd-badge hd-badge--sim"><i class="fa-solid fa-flask" aria-hidden="true"></i> 個人環境・模擬チケットによる練習</span>
+                    </div>
+                    <div class="summary-actions">
+                        <a href="#case-share" class="btn btn-primary">事例1：共有フォルダ</a>
+                        <a href="#case-windows" class="btn btn-secondary">事例2：アクセス権の確認</a>
+                        <a href="#case-network" class="btn btn-secondary">事例3：社内サイト表示不良</a>
+                        <a href="helpdesk-tool.html" class="btn btn-outline-dark">受付・引き継ぎツールを試す</a>
+                    </div>
+                </section>
+
+                <section class="hd-section" id="case-share" aria-labelledby="case-share-title">
+                    <div class="section-heading">
+                        <span class="heading-icon"><i class="fa-solid fa-folder-closed" aria-hidden="true"></i></span>
+                        <h2 class="heading-text" id="case-share-title">事例1：「異動先の共有フォルダが開けません」</h2>
+                    </div>
+                    <div class="hd-case-card">
+                        <div class="hd-case-meta">
+                            <span class="hd-badge hd-badge--sim">模擬チケット（AI支援で作成）</span>
+                            <span class="hd-badge">受付 → 切り分け → 引き継ぎ → 完了確認</span>
+                        </div>
+                        <p class="hd-case-summary"><strong>想定状況：</strong>異動初日の社員から「10時の会議で使う資料が入っている共有フォルダを開けない」と連絡。焦っている利用者の業務期限を押さえつつ、権限担当者がすぐ動ける情報を揃えて引き継ぐ流れです。</p>
+
+                        <div class="hd-steps">
+                            <article class="hd-step">
+                                <span class="hd-step-num">STEP 01</span>
+                                <h3>業務の期限と事実を聞く</h3>
+                                <p>「どのフォルダのどの資料が、いつまでに必要か」「画面に何と表示されているか（アクセスが拒否されました）」を最初に伺い、10時の会議に間に合わせる優先度を把握します。</p>
+                            </article>
+                            <article class="hd-step">
+                                <span class="hd-step-num">STEP 02</span>
+                                <h3>影響範囲を1分で切り分ける</h3>
+                                <p>同じ部署の同僚は同じフォルダを開けるかを確認。本人だけで起きていることから、ファイルサーバー障害ではなく異動に伴う権限設定（ADグループ反映）の可能性が高いと判断します。</p>
+                            </article>
+                            <article class="hd-step">
+                                <span class="hd-step-num">STEP 03</span>
+                                <h3>判断材料を揃えて担当へ依頼</h3>
+                                <p>対象者・異動日・対象UNCパス・エラー文言・同僚の接続可否・10時の会議期限を1件にまとめて権限担当へ引き継ぎます。権限変更は独断で行いません。</p>
+                            </article>
+                            <article class="hd-step">
+                                <span class="hd-step-num">STEP 04</span>
+                                <h3>途中連絡と再開確認まで見届ける</h3>
+                                <p>待ち時間が長くなる前に約束した時刻で進捗を連絡。権限反映後は「サインインし直して資料を開けるか」を利用者ご本人と確認してからチケットを閉じます。</p>
+                            </article>
+                        </div>
+
+                        <div class="hd-dialogue-grid">
+                            <div class="hd-message-box">
+                                <h3><i class="fa-solid fa-comment-dots" aria-hidden="true"></i> 利用者への一次返信・途中連絡の例</h3>
+                                <p>「ご連絡ありがとうございます。10時の会議で使う資料が開けない状況とのこと、承知いたしました。同じ部署の方は開けていることから、異動に伴うアクセス権の設定確認を権限担当へ依頼しております。確認結果が出次第すぐにお知らせし、進展がない場合も<strong>9時40分</strong>に途中経過をご連絡いたします。」</p>
+                            </div>
+                            <div class="hd-message-box hd-message-box--handoff">
+                                <h3><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> 権限担当への引き継ぎ要点</h3>
+                                <ul>
+                                    <li><strong>期限・影響：</strong>10:00開始の会議資料が閲覧不可（業務影響あり）</li>
+                                    <li><strong>対象：</strong>異動初日の利用者1名／共有パス（UNC）特定済み</li>
+                                    <li><strong>画面表示：</strong>「アクセスが拒否されました」</li>
+                                    <li><strong>切り分け結果：</strong>同部署の同僚端末では閲覧可能（サーバー障害ではない）</li>
+                                    <li><strong>依頼内容：</strong>異動申請の反映状況と所属グループ設定の確認</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="hd-source-links">詳細な会話全文は GitHub の <a href="https://github.com/ns7jp/ns7jp/blob/main/docs/helpdesk-intake.md" target="_blank" rel="noopener noreferrer">模擬チケット全文（helpdesk-intake.md）</a> に保存しています。</p>
+                    </div>
+                </section>
+
+                <section class="hd-section" id="case-windows" aria-labelledby="case-windows-title">
+                    <div class="section-heading">
+                        <span class="heading-icon"><i class="fa-brands fa-windows" aria-hidden="true"></i></span>
+                        <h2 class="heading-text" id="case-windows-title">事例2：部署ごとの共有フォルダとアクセス権を実機で確かめる</h2>
+                    </div>
+                    <div class="hd-case-card">
+                        <div class="hd-case-meta">
+                            <span class="hd-badge hd-badge--verified">社内研修での実機確認</span>
+                            <span class="hd-badge hd-badge--sim">個人仮想環境での本人操作（AI案内あり）</span>
+                        </div>
+                        <p class="hd-case-summary">問い合わせ対応で「なぜ権限を変えてもすぐ入れないことがあるのか」を根拠を持って案内できるよう、研修と個人の仮想環境の両方で共有フォルダの挙動を確認しました。</p>
+
+                        <div class="hd-compare-grid">
+                            <article class="hd-compare-card hd-compare-card--primary">
+                                <span class="hd-badge hd-badge--verified">社内研修（Windows Server 2019）</span>
+                                <h3>UNCパス直接接続と権限グループ削除の挙動</h3>
+                                <ul>
+                                    <li>Windows Server 2019 で共有フォルダを作成・設定</li>
+                                    <li>共有先のパス（UNCパス）を直接指定して開けることを確認</li>
+                                    <li>同じ利用者を権限グループから外すと、同じ共有先へのアクセスが拒否されることを確認</li>
+                                </ul>
+                            </article>
+                            <article class="hd-compare-card">
+                                <span class="hd-badge hd-badge--sim">個人VM（AIの案内を受けた本人操作）</span>
+                                <h3>部署異動と再サインイン後のアクセス変化</h3>
+                                <ul>
+                                    <li>各部署の一般利用者アカウントでサインインし、自部署フォルダの作成・読み取りと他部署の拒否を確認</li>
+                                    <li>部署異動を想定して所属グループを変更後、<strong>再サインインによって新部署が読め、旧部署が拒否される</strong>流れを確認</li>
+                                    <li>「権限反映後に再サインインをお願いする理由」を操作結果と結び付けて理解</li>
+                                </ul>
+                            </article>
+                        </div>
+
+                        <p class="hd-source-links">個人VMでの検証詳細：<a href="https://github.com/ns7jp/server/blob/main/docs/evidence/2026-11-10-kvm-ad-client-access-gpo.md" target="_blank" rel="noopener noreferrer">部署別共有アクセス試験の記録</a></p>
+                    </div>
+                </section>
+
+                <section class="hd-section" id="case-network" aria-labelledby="case-network-title">
+                    <div class="section-heading">
+                        <span class="heading-icon"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></span>
+                        <h2 class="heading-text" id="case-network-title">事例3：「社内サイトが開きません」名前解決と応答の切り分け</h2>
+                    </div>
+                    <div class="hd-case-card">
+                        <div class="hd-case-meta">
+                            <span class="hd-badge hd-badge--sim">Codex測定結果の整理＋連絡文例</span>
+                            <span class="hd-badge">DNS名前解決 vs Webサーバー応答</span>
+                        </div>
+                        <p class="hd-case-summary">「サイトが開けない」という申告は、Webサーバー停止なのか名前解決（DNS）の詰まりなのかで依頼先が変わります。条件を1つずつ変えて比べる切り分けの型と、利用者への伝え方を整理しました。</p>
+
+                        <div class="operation-table-wrap" role="region" aria-label="接続条件ごとの比較結果。横方向にスクロールできます" tabindex="0">
+                            <table class="operation-table">
+                                <caption class="sr-only">接続条件ごとの観測結果と切り分け判断</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">順番</th>
+                                        <th scope="col">変えた条件</th>
+                                        <th scope="col">観測した結果</th>
+                                        <th scope="col">ここで分かること</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>IPアドレスを直接指定</td>
+                                        <td>HTTP 200 / 本文取得成功（終了コード 0）</td>
+                                        <td>Webサーバー自体は応答できている。</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>サイト名で通常どおり接続</td>
+                                        <td>名前解決でタイムアウト / HTTP 000（終了コード 28）</td>
+                                        <td>名前から接続先を引く段階で止まっている。</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>URLを保ち接続先IPのみ指定</td>
+                                        <td>HTTP 200 / 本文取得成功（終了コード 0）</td>
+                                        <td>接続先が分かれば通常どおり目的ページを返せる。</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td>接続先指定を外して再確認</td>
+                                        <td>再び名前解決でタイムアウト（終了コード 28）</td>
+                                        <td>手順3は比較用であり、通常利用はまだ復旧していない。</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="hd-message-box" style="margin-top: 22px;">
+                            <h3><i class="fa-solid fa-comment-dots" aria-hidden="true"></i> 利用者への途中連絡の例</h3>
+                            <p>「確認用端末で試したところ、通常のサイト名では開けず、接続先を直接指定した場合のみ表示されました。サーバー自体ではなく名前から接続先を調べる部分で止まっている可能性があるため、ネットワーク担当へ確認を依頼しています。15分後に進展の有無を含めてご連絡します。」</p>
+                        </div>
+
+                        <p class="hd-source-links">再現コマンドと詳細メモ：<a href="https://github.com/ns7jp/ns7jp.github.io/blob/main/learning-docs/network-triage-lab.md" target="_blank" rel="noopener noreferrer">network-triage-lab.md</a> ／ その他の想定ケース：<a href="https://github.com/ns7jp/ns7jp.github.io/blob/main/learning-docs/support-scenarios.md" target="_blank" rel="noopener noreferrer">support-scenarios.md</a></p>
+                    </div>
+                </section>
+
+                <section class="hd-section" aria-labelledby="hd-principles-title">
+                    <div class="section-heading">
+                        <span class="heading-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></span>
+                        <h2 class="heading-text" id="hd-principles-title">一次対応で大切にしたい3つの姿勢</h2>
+                    </div>
+                    <div class="hd-principles-grid">
+                        <article class="hd-principle-card">
+                            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                            <h3>期限を聞き、待ち不安を減らす</h3>
+                            <p>会議や締切がある場合は最初に把握し、すぐ解決できなくても「次にいつ連絡するか」を約束して守ります。</p>
+                        </article>
+                        <article class="hd-principle-card">
+                            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                            <h3>推測と事実を分けて引き継ぐ</h3>
+                            <p>エラー文言・発生時刻・他端末での再現有無など、確認した事実だけを整理して上位担当に渡します。</p>
+                        </article>
+                        <article class="hd-principle-card">
+                            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                            <h3>繰り返す困りごとを手順に残す</h3>
+                            <p>物流現場で地図とチェックリストを作ったように、よくある問い合わせを分かりやすいメモに残して再発時の対応を速めます。</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="readiness-cta">
+                    <span>INTERACTIVE DEMO</span>
+                    <h2>一次対応の受付・引き継ぎツールをブラウザで試す</h2>
+                    <p>問い合わせ内容と確認済みチェックを選ぶと、利用者への返信文と上位担当への引き継ぎ票をその場で作成できます。</p>
+                    <div class="summary-actions">
+                        <a href="helpdesk-tool.html" class="btn btn-primary">ツールを動かしてみる</a>
+                        <a href="resume.html" class="btn btn-secondary">1ページ履歴書を見る</a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-main">Noriyuki Shimada</span>
+                <span class="logo-sub">Portfolio</span>
+            </div>
+            <div class="footer-nav">
+                <a href="helpdesk.html" aria-current="page">ヘルプデスク</a>
+                <a href="helpdesk-tool.html">受付ツール</a>
+                <a href="works.html">作品</a>
+                <a href="skills.html">スキル</a>
+                <a href="infra-lab.html">サーバー構築</a>
+                <a href="resume.html">履歴書</a>
+                <a href="me.html">自己紹介</a>
+                <a href="contact.html">連絡先</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://github.com/ns7jp" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="mailto:net7jp@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>&copy; 2026 Noriyuki Shimada's Portfolio. All rights reserved.</small>
+            <small class="footer-ai-disclosure">このサイトと関連作品は、文書・コードの作成にAI（Claude・Codex）の支援を大きく受けています。<a href="https://github.com/ns7jp/ns7jp/blob/main/docs/ai-usage.md" target="_blank" rel="noopener noreferrer">AIの支援範囲と確認状況</a></small>
+        </div>
+    </footer>
+</body>
+</html>
