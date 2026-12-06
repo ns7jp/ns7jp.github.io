@@ -5769,3 +5769,10 @@ main :where(.memory-tip, .terms-note, .terms-warning, .terms-check, .dialect-not
 .brief-summary-card p a {
     color: var(--accent-gold-light);
 }
+
+/* ===== 学習ノート（notes.html） ===== */
+.notes-group { margin-top: 48px; }
+.notes-group h2 { font-size: 2rem; margin-bottom: 20px; color: var(--text-dark); }
+.notes-group .summary-card { min-height: 0; padding: 22px 24px; }
+.notes-group .summary-card h3 { font-size: 1.6rem; margin-bottom: 8px; }
+@media (max-width: 900px) { .notes-group .summary-grid { grid-template-columns: 1fr; } }

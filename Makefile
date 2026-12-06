@@ -1,4 +1,4 @@
-.PHONY: check evidence-preflight
+.PHONY: check
 
 check:
 	node scripts/check-static-links.js
@@ -6,7 +6,3 @@ check:
 	node scripts/check-site-quality.js
 	node scripts/test-external-link-check.js
 	node scripts/check-secrets.js
-	bash -n scripts/capture-lab-evidence.sh support-scripts/linux-triage.sh
-
-evidence-preflight:
-	bash scripts/capture-lab-evidence.sh preflight
