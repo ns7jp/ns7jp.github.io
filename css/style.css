@@ -531,6 +531,10 @@ header nav ul li a::after {
     color: var(--text-light);
 }
 
+.hero-title .hero-phrase {
+    display: inline-block;
+}
+
 .hero-description {
     font-size: 1.7rem;
     color: rgba(255, 255, 255, 0.85);
